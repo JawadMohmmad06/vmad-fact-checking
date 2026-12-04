@@ -1,0 +1,32 @@
+# System / Office temp files
+.DS_Store
+~$*
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Superseded or internal files (not needed to review the work)
+paper.zip
+paper/main_pilot_backup.tex
+PAPER_DRAFT.md
+ROADMAP.md
+V-MAD_AI_Review_Report.pdf
+
+# LaTeX build files
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+
+# Run-time monitoring files from the pod sync
+vmad/full_run/sync.log
+vmad/full_run/sync_errors.log
+vmad/full_run/vllm_tail.log
+vmad/full_run/status.txt
+vmad/full_run/history.json
+vmad/full_run/dashboard.html
+vmad/report_full/stats_partial.json
+vmad/report_full/results.md
+vmad/report_full/risk_coverage.png

@@ -1,0 +1,75 @@
+{
+ "A_conf": {
+  "FAKE->FAKE": 157,
+  "REAL->FAKE": 104,
+  "FAKE->REAL": 94,
+  "REAL->REAL": 92,
+  "FAKE->ERROR": 1
+ },
+ "D_conf": {
+  "FAKE->REAL": 38,
+  "REAL->REAL": 158,
+  "FAKE->FAKE": 214,
+  "REAL->FAKE": 38
+ },
+ "abstain_by_gold": {
+  "FAKE": 61,
+  "REAL": 75
+ },
+ "abstain_forced_right": 86,
+ "abstain_n": 136,
+ "E_answered_right": 286,
+ "risk": {
+  "A_margin": {
+   "80": 0.4329608938547486,
+   "50": 0.41964285714285715
+  },
+  "D_confidence": {
+   "80": 0.12290502793296089,
+   "50": 0.0625
+  },
+  "D_evidence": {
+   "80": 0.1564245810055866,
+   "50": 0.12946428571428573
+  }
+ },
+ "snippets": {
+  "total": 4316,
+  "web": 3648,
+  "wikipedia": 668
+ },
+ "facts": {
+  "total": 1209,
+  "per_claim": 2.6986607142857144,
+  "UNVERIFIABLE": 400,
+  "SUPPORTED": 640,
+  "CONTRADICTED": 169
+ },
+ "decisive_mean": 0.6702008928571429,
+ "assertions": {
+  "total": 813,
+  "SUPPORTED": 372,
+  "CONTRADICTED": 170,
+  "UNVERIFIABLE": 271
+ },
+ "unsupported_pooled": 0.5424354243542435,
+ "unsupported_mean": 0.5669270833333333,
+ "low": {
+  "n": 105,
+  "fake": 89,
+  "right": 85,
+  "fake_right": 80,
+  "real": 16,
+  "real_right": 5
+ },
+ "errors_in_low": 20,
+ "errors_total": 76,
+ "ur_right": 0.5586917562724014,
+ "ur_wrong": 0.6072368421052632,
+ "tokens": {
+  "A_prompt": 91217.09843400448,
+  "A_comp": 4435.295302013423,
+  "V_prompt": 4379.044642857143,
+  "V_comp": 649.9620535714286
+ }
+}

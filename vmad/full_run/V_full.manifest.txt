@@ -1,0 +1,8 @@
+Thu Dec  3 05:56:54 UTC 2026
+NVIDIA A40
+ddgs                                     9.16.1
+torch                                    2.14.0
+vllm                                     0.34.0
+2f3dab11a01de8669928794680c8835229037249
+f14c78d6882d14ff8b5a14310907776f3636335d5910877b44b0686f8b3fdd53  data/snopes25_448.csv
+A: run_batch.py --workers 10 ; V: vmad_pipeline.py --workers 6

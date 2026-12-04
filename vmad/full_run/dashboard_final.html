@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>V-MAD Full Run</title>
+<style>
+:root{--bg:#F6F8F9;--card:#FFFFFF;--ink:#16213D;--muted:#5E6675;--line:#D5DBE0;--teal:#0F8A8A;--orange:#B8741A;--bad:#B4442F;--track:#E3E8EC}
+@media (prefers-color-scheme:dark){:root{--bg:#0F1526;--card:#18213A;--ink:#E8EDF2;--muted:#A3AEBD;--line:#2C3756;--teal:#3DBDBD;--orange:#E8A33B;--bad:#E27A65;--track:#2C3756}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:28px 16px 60px}
+h1{margin:0;font-size:28px}h2{font-size:18px;margin:0 0 12px}
+.sub{color:var(--muted);margin:4px 0 22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}@media(max-width:760px){.grid{grid-template-columns:1fr}}
+.prog{margin:8px 0 14px}.prow{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.prow span{color:var(--muted)}
+.track{height:10px;background:var(--track);border-radius:6px;overflow:hidden;margin-top:6px}.fill{height:100%;background:var(--teal)}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:13px}.scroll{overflow-x:auto}
+.muted{color:var(--muted)}.big{font-size:34px;font-weight:700;margin:0;color:var(--teal)}
+.ok{color:var(--teal);font-weight:600}.bad{color:var(--bad);font-weight:600}.claim{max-width:460px}
+.pill{display:inline-block;padding:2px 10px;border-radius:20px;background:var(--track);font-size:13px;font-weight:600}
+pre{white-space:pre-wrap;word-break:break-word;font-size:12px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;max-height:300px;overflow:auto;margin:0}
+</style></head><body><main>
+<h1>V-MAD full run: Snopes25, 448 claims</h1>
+<p class="sub"><span class="pill">finished</span> · last updated 2026-12-03 20:44:27 · Qwen2.5-14B-Instruct on one A40 · page refreshes every minute</p>
+<div class="card"><h2>Progress</h2><div class='prog'><div class='prow'><b>Baseline (D2D/ED2D code)</b><span>447 / 448 · 1 errors · ETA measuring…</span></div><div class='track'><div class='fill' style='width:99.8%'></div></div></div><div class='prog'><div class='prow'><b>V-MAD</b><span>448 / 448 · 0 errors · ETA done</span></div><div class='track'><div class='fill' style='width:100.0%'></div></div></div></div>
+<div class="grid">
+<div class="card"><h2>Head-to-head so far</h2><p class='big'>+27.3 pts</p><p>V-MAD minus baseline accuracy on the <b>447</b> claims both have finished. V-MAD alone right on <b>154</b>, baseline alone on <b>32</b>. Exact McNemar p = <b>2.42e-20</b>: statistically significant (p < 0.05).</p></div>
+<div class="card"><h2>How to read this</h2><p class="muted">Accuracy counts baseline ties as wrong. The interval is a 95% Wilson interval.
+"May abstain" accuracy is measured only on the claims V-MAD answered; coverage is the share answered.
+Numbers change as claims finish. Only the final numbers belong in the paper.</p></div>
+</div>
+<div class="card"><h2>Results on finished claims</h2><div class="scroll"><table>
+<tr><th>System</th><th>Claims</th><th>Coverage</th><th>Accuracy [95% CI]</th><th>Macro-F1</th><th>Confident errors</th><th>Tokens / claim</th></tr><tr><td>D2D/ED2D implementation (baseline)</td><td>447</td><td>100.0%</td><td><b>55.7%</b> <span class=muted>[51.1%, 60.2%]</span></td><td>54.7%</td><td>198</td><td>95,652</td></tr><tr><td>V-MAD, always answers</td><td>448</td><td>100.0%</td><td><b>83.0%</b> <span class=muted>[79.3%, 86.2%]</span></td><td>82.8%</td><td>76</td><td>5,029</td></tr><tr><td>V-MAD, may abstain</td><td>448</td><td>69.6%</td><td><b>91.7%</b></td><td>—</td><td>26</td><td>5,029</td></tr></table></div></div>
+<div class="card"><h2>Per class: precision / recall / F1</h2><div class="scroll"><table><tr><th>System</th><th>REAL</th><th>FAKE</th></tr><tr><td>D2D/ED2D implementation (baseline)</td><td>49.5% / 46.9% / 48.2%</td><td>60.2% / 62.5% / 61.3%</td></tr><tr><td>V-MAD, always answers</td><td>80.6% / 80.6% / 80.6%</td><td>84.9% / 84.9% / 84.9%</td></tr></table></div></div>
+<div class="card"><h2>Latest V-MAD claims</h2><div class="scroll"><table><tr><th>Claim</th><th>Gold</th><th>Baseline</th><th>V-MAD</th><th>Abstain?</th></tr><tr><td class='claim'>At age 95, former U.S. President Jimmy Carter fell and injured his head/eye, receiving 14 stitches, and the following day, he helped build h</td><td>REAL</td><td class='bad'>FAKE</td><td class='ok'>REAL</td><td>answered</td></tr><tr><td class='claim'>U.S. President-elect Donald Trump is the only U.S. president ever to not attend their successor&#x27;s inauguration.</td><td>FAKE</td><td class='bad'>REAL</td><td class='ok'>FAKE</td><td>answered</td></tr><tr><td class='claim'>President-elect Donald Trump once played tennis with tennis star Serena Williams.</td><td>REAL</td><td class='ok'>REAL</td><td class='bad'>FAKE</td><td>answered</td></tr><tr><td class='claim'>Facebook posts have accurately reported on referees being fired by the NBA, NCAA, NFL, NHL or other organizations for bribery or other misco</td><td>FAKE</td><td class='bad'>REAL</td><td class='bad'>REAL</td><td>abstain</td></tr><tr><td class='claim'>A photo circulating on social media for years authentically showed a 37-million-year-old fossilized whale skeleton discovered in Egypt.</td><td>REAL</td><td class='ok'>REAL</td><td class='ok'>REAL</td><td>abstain</td></tr><tr><td class='claim'>President-elect Donald Trump promised to pardon rioters who were convicted after storming the U.S. Capitol on Jan. 6, 2021.</td><td>REAL</td><td class='bad'>FAKE</td><td class='ok'>REAL</td><td>abstain</td></tr><tr><td class='claim'>OpenAI’s o1 model, used in ChatGPT Pro, was caught lying to developers to keep from being shut down.</td><td>REAL</td><td class='ok'>REAL</td><td class='bad'>FAKE</td><td>abstain</td></tr><tr><td class='claim'>Meta removed a guideline from its hateful-conduct policies on Jan. 7, 2025, that previously prohibited users from comparing women to &quot;househ</td><td>REAL</td><td class='ok'>REAL</td><td class='ok'>REAL</td><td>answered</td></tr><tr><td class='claim'>Reports show U.S. President-elect Donald Trump has a deal ready to buy Greenland.</td><td>FAKE</td><td class='ok'>FAKE</td><td class='ok'>FAKE</td><td>answered</td></tr><tr><td class='claim'>The CBS News TV show &quot;60 Minutes&quot; advised viewers to copy and paste a legal notice on Facebook that forbids Meta from using their personal d</td><td>FAKE</td><td class='ok'>FAKE</td><td class='ok'>FAKE</td><td>answered</td></tr><tr><td class='claim'>Singer Dolly Parton declined receiving the Presidential Medal of Freedom three times, twice from U.S. President-elect Donald Trump, and once</td><td>REAL</td><td class='ok'>REAL</td><td class='ok'>REAL</td><td>abstain</td></tr><tr><td class='claim'>Fire hydrants in Los Angeles ran out of water while firefighters were battling the January 2025 wildfires.</td><td>REAL</td><td class='bad'>FAKE</td><td class='ok'>REAL</td><td>answered</td></tr></table></div></div>
+<div class="grid">
+<div class="card"><h2>Baseline log (tail)</h2><pre>[435/448] snopes25-0892 REAL      gold=REAL ✓ 518s | elapsed 455.7m, eta 13.6m
+[436/448] snopes25-0887 FAKE      gold=FAKE ✓ 786s | elapsed 456.0m, eta 12.6m
+[437/448] snopes25-0902 FAKE      gold=FAKE ✓ 466s | elapsed 457.1m, eta 11.5m
+[438/448] snopes25-0891 FAKE      gold=REAL ✗ 752s | elapsed 457.4m, eta 10.4m
+[439/448] snopes25-0907 REAL      gold=REAL ✓ 415s | elapsed 457.5m, eta 9.4m
+[440/448] snopes25-0911 REAL      gold=REAL ✓ 548s | elapsed 460.4m, eta 8.4m
+[441/448] snopes25-0917 REAL      gold=REAL ✓ 374s | elapsed 460.7m, eta 7.3m
+[442/448] snopes25-0900 FAKE      gold=REAL ✗ 781s | elapsed 462.0m, eta 6.3m
+[443/448] snopes25-0916 FAKE      gold=REAL ✗ 514s | elapsed 462.4m, eta 5.2m
+[444/448] snopes25-0906 FAKE      gold=FAKE ✓ 766s | elapsed 462.9m, eta 4.2m
+[445/448] snopes25-0922 REAL      gold=REAL ✓ 459s | elapsed 463.7m, eta 3.1m
+[446/448] snopes25-0921 REAL      gold=FAKE ✗ 617s | elapsed 466.0m, eta 2.1m
+[447/448] snopes25-0927 FAKE      gold=REAL ✗ 554s | elapsed 466.6m, eta 1.0m
+[448/448] snopes25-0925 REAL      gold=FAKE ✗ 586s | elapsed 466.9m, eta 0.0m
+done: 447 ok, 1 errors in 466.9 min</pre></div>
+<div class="card"><h2>V-MAD log (tail)</h2><pre>[434/448] snopes25-0890 FAKE         p=0 gold=FAKE ev=10 dec=0.67 172s | 183.8m
+[435/448] snopes25-0889 INSUFFICIENT p=30 gold=FAKE ev=10 dec=1.00 210s | 183.9m
+[436/448] snopes25-0891 REAL         p=95 gold=REAL ev=10 dec=1.00 191s | 184.1m
+[437/448] snopes25-0900 REAL         p=100 gold=REAL ev=10 dec=1.00 127s | 184.2m
+[438/448] snopes25-0892 INSUFFICIENT p=50 gold=REAL ev=10 dec=0.67 201s | 184.5m
+[439/448] snopes25-0902 FAKE         p=5 gold=FAKE ev=8 dec=0.50 180s | 186.0m
+[440/448] snopes25-0906 FAKE         p=10 gold=FAKE ev=10 dec=1.00 188s | 186.9m
+[441/448] snopes25-0907 REAL         p=95 gold=REAL ev=10 dec=1.00 195s | 187.2m
+[442/448] snopes25-0917 INSUFFICIENT p=30 gold=REAL ev=10 dec=0.33 168s | 187.3m
+[443/448] snopes25-0916 INSUFFICIENT p=50 gold=REAL ev=10 dec=0.50 198s | 187.5m
+[444/448] snopes25-0911 INSUFFICIENT p=50 gold=REAL ev=10 dec=0.67 207s | 187.5m
+[445/448] snopes25-0921 INSUFFICIENT p=50 gold=FAKE ev=10 dec=0.00 157s | 188.6m
+[446/448] snopes25-0922 FAKE         p=10 gold=REAL ev=10 dec=1.00 100s | 188.6m
+[447/448] snopes25-0925 FAKE         p=10 gold=FAKE ev=10 dec=1.00 145s | 189.6m
+[448/448] snopes25-0927 REAL         p=95 gold=REAL ev=10 dec=1.00 146s | 189.8m</pre></div>
+</div>
+</main></body></html>
