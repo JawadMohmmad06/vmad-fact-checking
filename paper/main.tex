@@ -78,7 +78,7 @@ A selective classifier may decline to predict. Its quality is summarized by the 
 
 \section{Method}
 
-Given a claim $c$, V-MAD returns a label in $\{\textsc{Real},\textsc{Fake},\textsc{Insufficient}\}$ together with a probability $p_{\text{true}}\in[0,100]$. A single instruction-tuned LLM plays every role through different prompts (Fig.~\ref{fig:pipeline}). All prompts ask for JSON output, except the debaters', which return free text.
+Given a claim $c$, V-MAD returns one of three labels, \textsc{Real}, \textsc{Fake} or \textsc{Insufficient}, together with a probability $p_{\text{true}}\in[0,100]$. A single instruction-tuned LLM plays every role through different prompts (Fig.~\ref{fig:pipeline}). All prompts ask for JSON output, except the debaters', which return free text.
 
 \begin{figure*}[t]
 \centering
@@ -210,10 +210,7 @@ The results do not support the specific abstention signal we proposed. ``No evid
 \rev{Code, prompts, the 448-claim test set, all per-claim outputs (including every retrieved evidence snippet, verifier label and judge rationale), run logs and an analysis notebook that reproduces every number and figure are available at \url{https://github.com/JawadMohmmad06/vmad-fact-checking}. Snopes25 is available from the D2D/ED2D authors' repository.}
 
 \section*{Acknowledgment}
-\rev{The author used Claude Opus 5.5 (Anthropic, model ID claude-opus-5-5) through Claude Code to help write the experiment code, run the experiments, generate the draw.io figure sources and draft and edit all sections of this paper. The same model produced the AI referee report that guided this revision. All numbers were recomputed from the released raw outputs, and the author takes full responsibility for the content.}
-
-\section*{Declarations}
-\rev{\textbf{Funding:} This work received no external funding. \textbf{Conflict of interest:} The author declares no conflict of interest.}
+\rev{The author used Claude Opus 5.5 (Anthropic, model ID claude-opus-5-5) through Claude Code to help write the experiment code, run the experiments, generate the draw.io figure sources and draft and edit all sections of this paper. The same model produced the AI referee report that guided this revision. All numbers were recomputed from the released raw outputs, and the author takes full responsibility for the content. \textbf{Funding:} none. \textbf{Conflict of interest:} none declared.}
 
 \bibliographystyle{IEEEtran}
 \bibliography{refs}
