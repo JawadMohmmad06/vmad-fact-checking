@@ -1,0 +1,177 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+\begin{document}
+
+\title{V-MAD: Evidence-Grounded Multi-Agent Debate with Claim-Level Verification and Abstention for Misinformation Detection}
+
+% TODO: replace with real author names and affiliations before submission.
+\author{\IEEEauthorblockN{Author Name}
+\IEEEauthorblockA{\textit{Department} \\
+\textit{Institution}\\
+City, Country \\
+email@institution.edu}}
+
+\maketitle
+
+\begin{abstract}
+Multi-agent debate (MAD) frameworks for misinformation detection let large language model (LLM) agents argue for and against a claim before a judge issues a verdict. Existing systems such as Debate-to-Detect (D2D) and its evidence-augmented extension ED2D ground the debate in model knowledge and a Wikipedia lookup, and they are designed to return a binary verdict. We present V-MAD, a lightweight pipeline that (i) decomposes a claim into atomic facts, (ii) retrieves evidence from several web sources while excluding fact-checking websites, (iii) runs a short debate in which every factual statement must cite retrieved evidence, (iv) has a verifier agent label each atomic fact and each debater assertion as supported, contradicted or unverifiable, and (v) allows the judge to abstain. We evaluate both systems on all 448 binary-rated claims of the Snopes25 benchmark, using the same open model (Qwen2.5-14B-Instruct) for all agents. V-MAD classified 83.0\% of claims correctly (95\% CI 79.5--86.6) compared with 55.6\% (51.1--60.3) for the public D2D/ED2D implementation, a gain of 27.5 points (exact McNemar $p=1.5\times10^{-20}$), while using about 19$\times$ fewer tokens per claim. When V-MAD's judge was allowed to abstain, it answered 69.6\% of claims with 8.3\% error and reduced confidently wrong verdicts from 76 to 26. Contrary to our hypothesis, an abstention score based on how much of the claim the evidence settled did not outperform a plain confidence threshold (AURC 0.119 vs.\ 0.078): claims with little retrievable evidence were mostly false (89 of 105), and V-MAD classified them about as accurately as the rest. We discuss what this implies for abstention design in evidence-grounded fact-checking.
+\end{abstract}
+
+\begin{IEEEkeywords}
+misinformation detection, fact verification, multi-agent debate, large language models, retrieval-augmented generation, selective prediction, abstention
+\end{IEEEkeywords}
+
+\section{Introduction}
+
+Large language models (LLMs) are increasingly used to judge whether news claims are true. Multi-agent debate (MAD)~\cite{du2024debate} is an attractive design for this task: agents assigned to opposing sides expose weaknesses in each other's reasoning, and a judge weighs the exchange. Debate-to-Detect (D2D)~\cite{han2025d2d} casts misinformation detection as a five-stage debate scored by a judging panel, and ED2D~\cite{han2026ed2d} adds an evidence retrieval module and introduces Snopes25, a benchmark of 448 claims fact-checked by Snopes between January and June 2025.
+
+Two properties of these systems motivate this work. First, the debate is persuasive by design, and a persuasive but wrong explanation may mislead human readers; ED2D's own user study examines how debate transcripts change beliefs~\cite{han2026ed2d}. Second, the systems are designed around a binary REAL/FAKE decision. In the public implementation, a tie in judge scores yields ``uncertain'', but no step decides whether the evidence is sufficient. Fact-verification datasets such as FEVER~\cite{thorne2018fever} have long included a ``not enough information'' class, and selective prediction~\cite{elyaniv2010selective,geifman2017selective} offers tools for evaluating classifiers that may abstain. Among debate-based systems, PROClaim~\cite{chowdhury2026proclaim} admits inconclusive verdicts. However, we are not aware of work that verifies the debaters' own assertions against retrieved evidence \emph{and} evaluates abstention with risk--coverage analysis on news claims.
+
+We propose V-MAD, which adds three ingredients to evidence-based debate: claim decomposition into atomic facts, a verifier that checks the debaters' own factual assertions against retrieved evidence, and a judge that may abstain. Our contributions are:
+\begin{itemize}
+\item A five-stage pipeline (decompose, retrieve, debate, verify, decide) that grounds every debater assertion in retrieved, citable evidence and exposes an explicit abstention option. It uses five LLM calls per claim.
+\item An evaluation protocol for debate-based detectors on Snopes25 that reports risk--coverage curves alongside accuracy, together with a leakage guard that removes fact-checking websites from retrieved evidence.
+\item An evaluation on all 448 binary Snopes25 claims comparing V-MAD with the public D2D/ED2D implementation under the same open model. It reports a large and statistically significant accuracy and efficiency gain, and a negative result for our evidence-coverage abstention hypothesis.
+\end{itemize}
+
+\section{Related Work}
+
+\subsection{Multi-agent debate for misinformation}
+Du et al.~\cite{du2024debate} showed that letting several LLM instances debate can improve factuality and reasoning. D2D~\cite{han2025d2d} assigns domain-specific profiles to affirmative and negative agents and runs opening, rebuttal, free-debate, closing and judgment stages; the judges score several dimensions and the verdict follows from the totals. ED2D~\cite{han2026ed2d} extends D2D with evidence retrieval, evaluates on three benchmarks including the new Snopes25, and studies the persuasive effect of debate transcripts on people. TruEDebate~\cite{liu2025truedebate} uses debate together with synthesis and analysis agents for fake news detection. PROClaim~\cite{chowdhury2026proclaim} stages a courtroom-style debate with progressive retrieval-augmented generation that expands the evidence pool during the debate, and reports that its judges tend to over-produce refute or inconclusive verdicts. Tool-MAD~\cite{jeong2026toolmad} equips debating agents with diverse retrieval tools for fact verification. To our knowledge, V-MAD differs from these systems by combining a separate verifier for each debater assertion with an abstention option that is evaluated using risk--coverage curves.
+
+\subsection{Atomic facts and insufficient evidence}
+FActScore~\cite{min2023factscore} evaluates long-form generations by splitting them into atomic facts and checking each against a knowledge source. We apply the same idea both to the input claim and to the debaters' arguments. FEVER~\cite{thorne2018fever} labels claims as Supported, Refuted or NotEnoughInfo; our three labels mirror this at the level of atomic facts.
+
+\subsection{Selective prediction}
+A selective classifier may decline to predict. Its quality is summarized by the risk (error rate on accepted inputs) at each coverage (fraction accepted), and by the area under the risk--coverage curve (AURC)~\cite{elyaniv2010selective,geifman2017selective}. We use these measures to compare abstention rules.
+
+\section{Method}
+
+Given a claim $c$, V-MAD returns a label in $\{\textsc{Real},\textsc{Fake},\textsc{Insufficient}\}$ together with a probability $p_{\text{true}}\in[0,100]$. A single instruction-tuned LLM plays every role through different prompts. All prompts ask for JSON output, except the debaters', which return free text.
+
+\textbf{1) Decompose.} The LLM splits $c$ into 1--4 atomic, independently checkable facts (who, what, when, where, numbers) and writes 2--3 neutral search queries. The prompt forbids words such as ``fake'', ``hoax'' or ``true'' in queries, to avoid steering retrieval toward debunks.
+
+\textbf{2) Retrieve.} For each query we collect the top six web results through the \texttt{ddgs} metasearch library and the top three Wikipedia full-text search results. URLs are de-duplicated. As a leakage guard, we drop results from 23 fact-checking domains (e.g., snopes.com, politifact.com, factcheck.org) and any URL that contains ``fact-check'', ``factcheck'', ``/verify/'', ``debunk'' or ``hoax''. Up to ten snippets are kept, web results first, each with an identifier (E1, E2, \ldots), its domain and its title. Snippet text is truncated to 400 characters in prompts.
+
+\textbf{3) Debate.} A \textsc{True} debater and a \textsc{False} debater each write one argument of at most 150 words. They may use only the evidence list and must cite an evidence identifier after every factual statement. They are also told to concede when the evidence does not support their side.
+
+\textbf{4) Verify.} A verifier agent sees the atomic facts, the evidence and both arguments. It labels each atomic fact, and up to four factual assertions per debater, as \textsc{Supported}, \textsc{Contradicted} or \textsc{Unverifiable}, citing evidence identifiers and using only the evidence.
+
+\textbf{5) Decide.} The judge receives the verified labels, the evidence and the arguments. It is instructed to rank verified evidence above persuasive style, to ignore unverifiable assertions, and to output \textsc{Insufficient} when the evidence for the central fact is weak, missing or conflicting. It always returns $p_{\text{true}}$ as well.
+
+\textbf{Decision rules.} We evaluate two operating modes of the same run. \emph{Forced} (system D): \textsc{Real} if $p_{\text{true}}\ge 50$, otherwise \textsc{Fake}. \emph{Abstaining} (system E): the judge's three-way label, where \textsc{Insufficient} counts as an abstention.
+
+\textbf{Abstention scores.} To trace risk--coverage curves, we rank claims by a selection score and answer the top-$k$. The \emph{plain confidence} score is $|p_{\text{true}}-50|$. The \emph{evidence-coverage} score is the fraction of atomic facts labeled \textsc{Supported} or \textsc{Contradicted} (the decisive fraction), plus $0.1\cdot|p_{\text{true}}-50|/50$ to break ties. It encodes the hypothesis that errors concentrate where evidence is thin.
+
+Per claim, V-MAD makes exactly five LLM calls: decomposition, two debaters, verification and judgment.
+
+\section{Experimental Setup}
+
+\textbf{Data.} We use the public Snopes25 release from the D2D/ED2D authors' repository. Of its 928 Snopes records, 448 are rated True (196) or False (252); ratings were whitespace-normalized before filtering. True maps to \textsc{Real} and False to \textsc{Fake}. Only the claim sentence is given to the systems. The Snopes article body is never used. We evaluate on all 448 claims; both systems ran on exactly the same claims. An earlier pilot on a stratified 40-claim subset (20 \textsc{Real}, 20 \textsc{Fake}) pointed in the same direction (80.0\% vs.\ 62.5\%) but was too small to be conclusive.
+
+\textbf{Baseline.} We run the public Debate-to-Detect implementation (version 2.0, ``evidence-based'') released in the authors' repository. It retrieves Wikipedia page summaries for LLM-extracted keywords and determines the verdict from the summed judge scores. The repository notes that its prompts are simplified for demonstration, so this baseline is not identical to the configuration reported in the ED2D paper, and we refer to it as the \emph{D2D/ED2D implementation}. We kept its default settings (sampling temperature $T=1$, one free-debate round) and made only the changes needed to run it with a current OpenAI-compatible client and a local model. The implementation returns \textsc{Uncertain} when the two sides tie; we count such cases as errors.
+
+\textbf{Model and serving.} All agents in both systems use Qwen2.5-14B-Instruct~\cite{qwen2024qwen25} in bfloat16, served with vLLM~\cite{kwon2023vllm} (32K context) on a single NVIDIA A40 (48\,GB). V-MAD uses temperature 0 (seed 0) for decomposition, verification and judgment, and 0.3 for the debaters. The two systems ran concurrently on the same GPU (10 workers for the baseline, 6 for V-MAD), so the wall-clock times we report are indicative only. One baseline claim (snopes25-0114) exceeded the 32K context limit during the debate and produced no verdict; we count it as an error for the baseline.
+
+\textbf{Metrics.} We report accuracy with a 95\% bootstrap confidence interval~\cite{efron1979bootstrap} (10{,}000 resamples), macro-F1, confident errors (wrong non-abstained verdicts), coverage, risk on answered claims, AURC (mean risk over all $k=1,\dots,n$), tokens and LLM calls per claim. For V-MAD we also report the decisive fraction and the unsupported-assertion rate (share of debater assertions not labeled \textsc{Supported}). The two systems are compared with an exact McNemar test~\cite{mcnemar1947} and a paired bootstrap of the accuracy difference (10{,}000 resamples).
+
+\section{Results}
+
+\subsection{Detection}
+
+Table~\ref{tab:detection} summarizes detection performance. V-MAD in forced mode classified 372 of 448 claims correctly (83.0\%). Its errors were balanced (38 \textsc{Fake} claims called \textsc{Real}, 38 \textsc{Real} claims called \textsc{Fake}), giving F1 of 0.806 on \textsc{Real} and 0.849 on \textsc{Fake}. The baseline classified 249 correctly (55.6\%). It produced 198 wrong verdicts (94 \textsc{Fake} claims called \textsc{Real}, 104 \textsc{Real} claims called \textsc{Fake}) and failed on one claim; its F1 on \textsc{Real} was only 0.482. V-MAD alone was correct on 155 claims, the baseline alone on 32; both were correct on 217 and both wrong on 44. The exact McNemar test gives $p=1.5\times10^{-20}$, and the paired bootstrap interval for the accuracy difference is $+27.5$ points [$+21.9$, $+32.8$].
+
+The baseline used 30.0 LLM calls and 95{,}652 tokens per claim on average (91{,}217 prompt and 4{,}435 completion tokens) and took 619\,s per claim. V-MAD used 5 calls and 5{,}029 tokens (4{,}379 prompt and 650 completion), about 19$\times$ fewer tokens, and took 152\,s per claim.
+
+\begin{table}[t]
+\caption{Detection on all 448 Snopes25 claims (196 Real, 252 Fake). F1$_{\mathrm{m}}$ is macro-F1. Confident errors are wrong non-abstained verdicts. The baseline's one failed claim (no verdict) counts as an error.}
+\label{tab:detection}
+\centering
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccc}
+\toprule
+System & Cov. & Acc. [95\% CI] & F1$_{\mathrm{m}}$ & Conf.\ err. \\
+\midrule
+D2D/ED2D impl. & 100\% & 55.6 [51.1, 60.3] & 54.7 & 198$^\ddagger$ \\
+V-MAD, forced (D) & 100\% & 83.0 [79.5, 86.6] & 82.8 & 76 \\
+V-MAD, abstain (E) & 70\% & 91.7$^\dagger$ & -- & 26 \\
+\bottomrule
+\multicolumn{5}{l}{\footnotesize $^\dagger$On the 312 answered claims. $^\ddagger$Plus 1 failed claim.}
+\end{tabular}
+\end{table}
+
+\subsection{Abstention and selective prediction}
+
+With abstention enabled, the judge declined 136 claims (75 \textsc{Real}, 61 \textsc{Fake}) and answered 312, getting 286 right. Of the 136 abstained claims, the forced verdict would have been correct on 86 and wrong on 50. Abstention therefore removed 50 of V-MAD's 76 errors, at the cost of 30.4\% coverage.
+
+Fig.~\ref{fig:rc} and Table~\ref{tab:rc} compare risk--coverage behavior. Ranking V-MAD's forced verdicts by plain judge confidence gave the lowest AURC (0.078). The evidence-coverage score gave 0.119, and the baseline's score margin 0.371. The baseline's curve is nearly flat: its margin between judge totals barely separates right from wrong verdicts. The judge's own abstention decision (69.6\% coverage, 8.3\% risk) lies close to the plain-confidence curve, which has 12.3\% risk at 80\% coverage and 6.2\% at 50\%.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_risk_coverage.pdf}
+\caption{Risk--coverage curves on all 448 Snopes25 claims. Each curve answers the $k$ claims with the highest selection score. The star marks V-MAD's judge-driven abstention.}
+\label{fig:rc}
+\end{figure}
+
+\begin{table}[t]
+\caption{Selective prediction. AURC is mean risk over all coverage levels (lower is better).}
+\label{tab:rc}
+\centering
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccc}
+\toprule
+Selection score & AURC & Risk@80\% & Risk@50\% \\
+\midrule
+D2D/ED2D, score margin & 0.371 & 43.3\% & 42.0\% \\
+V-MAD, plain confidence & 0.078 & 12.3\% & 6.2\% \\
+V-MAD, evidence cov. & 0.119 & 15.6\% & 12.9\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Evidence and verification}
+
+V-MAD retrieved 4{,}316 snippets in total (3{,}648 web, 668 Wikipedia), on average 9.6 per claim from 7.2 distinct domains. The leakage guard removed 1{,}032 fact-checking results, and at least one was removed for 372 of the 448 claims (83\%), which shows that fact-check pages are commonly returned for these claims. Web search failed 81 times (0.18 per claim).
+
+Claims were split into 2.7 atomic facts on average. Of the 1{,}209 facts, the verifier labeled 640 \textsc{Supported}, 169 \textsc{Contradicted} and 400 \textsc{Unverifiable}, so the evidence settled 67.0\% of facts on average per claim. Of the 813 debater assertions the verifier extracted, 372 were \textsc{Supported}, 170 \textsc{Contradicted} and 271 \textsc{Unverifiable}. That is 54.2\% unsupported when pooled, or 56.7\% averaged per claim, even though the debaters were told to use only the evidence. The rate was only slightly higher when the forced verdict was wrong (60.7\%) than when it was right (55.9\%).
+
+\subsection{Error analysis}
+
+The evidence-coverage hypothesis predicted that errors would cluster where evidence settled little of the claim. It did not. Of the 105 claims with a decisive fraction below 0.5, 89 were false. V-MAD classified 85 of them correctly (81.0\%), close to its 83.7\% on the other 343 claims, and these claims held 20 of the 76 forced-mode errors (26\%), roughly their share of the data (23\%). Thin evidence was instead a strong cue for \textsc{Fake}: V-MAD got 80 of the 89 false claims right but only 5 of the 16 true ones. In Snopes25, a fabricated claim often has no corroborating coverage, so the absence of evidence was itself informative. Ranking such claims as least reliable discarded mostly correct answers first.
+
+As an illustration of the benefit of retrieval, consider the claim that an image authentically showed a 1950s \emph{New York Daily Mirror} clipping (gold \textsc{Real}). The baseline returned \textsc{Fake} (judge totals 17 vs.\ 18). For V-MAD, the verifier marked every atomic fact as settled by the retrieved evidence, and the judge returned \textsc{Real} with $p_{\text{true}}=95$.
+
+\section{Discussion}
+
+The full evaluation supports two parts of the V-MAD design. Grounding a short debate in multi-source evidence with explicit verification gave higher accuracy than the much longer Wikipedia-grounded debate, at a small fraction of the tokens. A judge that can abstain also cut confidently wrong verdicts by two thirds (76 to 26).
+
+The results do not support the specific abstention signal we proposed. ``No evidence found'' and ``conflicting evidence'' should not be treated alike: for claims about events, a lack of any coverage points toward \textsc{Fake}, whereas mixed support and contradiction indicates genuine uncertainty. Two follow-up signals are natural: the degree of conflict between supported and contradicted facts, and the unsupported-assertion rate of the winning side. The judge also abstained more than needed: it declined 30.4\% of claims, and its forced verdict would have been right on 86 of those 136. Its threshold should be calibrated on a held-out development split rather than left to the prompt.
+
+\section{Limitations and Ethical Considerations}
+
+\textbf{Single benchmark.} The study uses all 448 binary claims of one benchmark, Snopes25. The accuracy difference is significant there, but we have not tested other datasets, languages or claim types.
+
+\textbf{Temporal leakage.} The web search cannot be restricted to pages published before each claim's fact-check date. Although fact-checking sites and URLs are filtered, later news coverage of a debunk may still be retrieved and may inflate V-MAD's accuracy relative to a Wikipedia-only baseline. A date-filtered retrieval pipeline is required before the results can be considered conclusive.
+
+\textbf{Baseline fidelity.} The baseline is the public D2D/ED2D implementation with simplified prompts, run with Qwen2.5-14B-Instruct rather than the models used in the original papers. Its accuracy here should not be compared directly with published numbers. Its long debate also hit the 32K context limit on one claim.
+
+\textbf{Ablations.} We have not yet isolated the contributions of broader retrieval and of claim-level verification. Doing so requires running each component separately on top of the baseline.
+
+\textbf{Single model and single run.} All agents share one model, and each system was run once. Stochastic decoding (temperature 1 in the baseline, 0.3 for V-MAD's debaters) adds run-to-run variance that we did not measure.
+
+\textbf{Ethics.} Debate transcripts can be persuasive even when wrong. A system that abstains when evidence is insufficient is intended to reduce that risk, but automated verdicts should support, not replace, human fact-checkers. We used only publicly available claims and web content.
+
+\section{Conclusion}
+
+We introduced V-MAD, an evidence-grounded multi-agent debate pipeline with claim-level verification and abstention. On all 448 binary Snopes25 claims with a shared open model, it was more accurate than the public D2D/ED2D implementation (83.0\% vs.\ 55.6\%, $p=1.5\times10^{-20}$) while using about 19$\times$ fewer tokens. Its abstention option cut confident errors from 76 to 26 at 69.6\% coverage. An abstention signal based on evidence coverage underperformed plain confidence, because missing evidence tended to indicate false claims. Next steps are date-restricted retrieval, component ablations, calibrated abstention and evaluation on further benchmarks.
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\end{document}

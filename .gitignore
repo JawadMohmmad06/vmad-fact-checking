@@ -30,3 +30,11 @@ vmad/full_run/dashboard.html
 vmad/report_full/stats_partial.json
 vmad/report_full/results.md
 vmad/report_full/risk_coverage.png
+
+# LaTeX build files anywhere
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz

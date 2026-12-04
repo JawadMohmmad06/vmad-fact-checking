@@ -158,11 +158,16 @@ def fig2():
     d.text(L, T + H + 16, W, 16, "Coverage (share of claims answered)", size=10)
     d.text(-62, T + H / 2 - 8, 140, 16, "Risk (error on answered)", size=10, extra="rotation=-90;")
     for name, col, dash, pts in curves:
-        d.line([(X(c), Y(min(r, YMAX))) for c, r in pts], color=col, width=1.6, dash=dash)
+        xy = []
+        for c, r in pts:  # one point per 0.5 px step; repeated points break draw.io edges
+            q = (round(X(c) * 2) / 2, round(Y(min(r, YMAX)) * 2) / 2)
+            if not xy or q != xy[-1]:
+                xy.append(q)
+        d.line(xy, color=col, width=1.6, dash=dash)
     d.box(X(star[0]) - 7, Y(star[1]) - 7, 14, 14, "",
           f"shape=mxgraph.basic.star;fillColor={ORANGE};strokeColor={NAVY};strokeWidth=0.8;")
     # legend
-    lx, ly = L + 8, T + 6
+    lx, ly = L + 0.38 * W, Y(0.37)  # empty band between the curves
     for k, (name, col, dash, _) in enumerate(curves):
         yy = ly + k * 14 + 7
         d.line([(lx, yy), (lx + 22, yy)], color=col, width=1.6, dash=dash)
@@ -170,7 +175,7 @@ def fig2():
     yy = ly + 3 * 14 + 7
     d.box(lx + 5, yy - 6, 12, 12, "", f"shape=mxgraph.basic.star;fillColor={ORANGE};strokeColor={NAVY};strokeWidth=0.8;")
     d.text(lx + 26, yy - 7, 190, 14,
-           f"V-MAD, judge abstains ({star[0]:.0%} cov., {star[1]:.1%} risk)", size=9, align="left")
+           f"V-MAD abstains ({star[0]:.0%} cov., {star[1]:.1%} risk)", size=9, align="left")
     d.save(OUT / "fig2_risk_coverage.drawio")
 
 

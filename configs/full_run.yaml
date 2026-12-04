@@ -1,0 +1,34 @@
+# Settings of the full 448-claim run reported in the paper (3 December 2026).
+model:
+  name: Qwen/Qwen2.5-14B-Instruct
+  served_name: qwen14b
+  dtype: bfloat16
+  server: vllm 0.34 (OpenAI-compatible API at http://localhost:8000/v1)
+  max_model_len: 32768
+hardware:
+  gpu: NVIDIA A40 (48 GB), RunPod
+  note: baseline and V-MAD ran concurrently on the same GPU
+data:
+  test_set: vmad/snopes25_448.csv    # 448 claims: 196 REAL, 252 FAKE
+  pilot_subset: vmad/subset40.csv     # 20 REAL, 20 FAKE
+vmad:                                 # vmad/vmad_pipeline.py
+  llm_calls_per_claim: 5
+  temperature: {decompose: 0.0, debaters: 0.3, verifier: 0.0, judge: 0.0}
+  seed: 0
+  max_tokens: {decompose: 400, debater: 300, verifier: 1200, judge: 300}
+  facts_per_claim: 1-4
+  queries_per_claim: 2-3
+  retrieval: {web_results_per_query: 6, wikipedia_results_per_query: 3, max_snippets: 10, snippet_chars_in_prompt: 400}
+  leakage_guard: 23 fact-checking domains + URL pattern "fact-check|factcheck|/verify/|hoax|debunk"
+  forced_verdict: REAL if p_true >= 50 else FAKE
+  workers: 6
+baseline:                             # vmad/run_batch.py over the Debate-to-Detect repo (v2.0, evidence-based)
+  temperature: 1.0
+  free_debate_rounds: 1
+  tie_rule: UNCERTAIN counts as wrong
+  failed_claim: snopes25-0114 (context overflow) counts as wrong
+  workers: 10
+statistics:
+  bootstrap_resamples: 10000
+  seed: 0
+  test: exact McNemar

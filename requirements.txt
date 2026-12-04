@@ -1,0 +1,14 @@
+# Analysis notebook and statistics (runs on CPU; versions used to build vmad_results.ipynb)
+numpy>=2.0
+pandas>=2.0
+matplotlib>=3.8
+jupyter
+nbformat
+nbclient
+# LLM pipelines (GPU machine; versions used for the full run)
+openai>=1.0
+requests
+ddgs                 # web metasearch used by V-MAD retrieval
+vllm==0.34.*         # serves Qwen2.5-14B-Instruct (torch 2.14, CUDA 13)
+# The baseline additionally needs the Debate-to-Detect repository's own requirements
+# (wikipedia, duckduckgo-search, trafilatura, openpyxl, scikit-learn).
