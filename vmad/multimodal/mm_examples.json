@@ -1,5 +1,5 @@
 {
- "headline": "Adding the image did not improve accuracy in the pilot",
+ "headline": "Extra: adding the image gave no gain in the pilot",
  "takeaway": "The image helped on some claims and hurt on others. A 7B vision model misses details, and the judge trusts its description.",
  "notes": "Both arms used the same archived evidence. Forced accuracy 80.3% text only vs 78.7% with image; the paired difference is not significant (7 vs 6 claims, exact McNemar p = 1.0). Confident errors rose from 4 to 9.",
  "conclusion": "adding image descriptions gave no gain in a 61-claim pilot",

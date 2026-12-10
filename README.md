@@ -45,7 +45,7 @@ A new **Look** step has Qwen2.5-VL-7B describe the image a claim refers to. The 
 ## Presentation
 
 [`presentation/`](presentation/) contains everything for the talk:
-- the slide deck, `V-MAD_Presentation.pptx` (16 slides, with speaker notes);
+- the slide deck, `V-MAD_Presentation.pptx` (17 slides, with speaker notes);
 - PNG figures: the pipeline diagram, risk–coverage curves and result charts;
 - CSV result tables;
 - the scripts that rebuild them: `make_charts.py` and `build_deck.js`.

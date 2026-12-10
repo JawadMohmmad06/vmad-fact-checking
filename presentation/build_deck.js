@@ -41,7 +41,7 @@ pres.defineSlideMaster({
     { placeholder: { options: { name: "title", type: "title", x: 0.8, y: 2.3, w: 11.7, h: 1.6,
         fontSize: 44, bold: true, color: C.background1, valign: "bottom", align: "left", margin: 0 }, text: "" } },
     { placeholder: { options: { name: "body", type: "body", x: 0.8, y: 4.05, w: 11.7, h: 1.2,
-        fontSize: 20, color: "CADCFC", valign: "top", margin: 0 }, text: "" } },
+        fontSize: 20, color: "CADCFC", valign: "top", margin: 0, h: 2.2 }, text: "" } },
   ],
 });
 pres.defineSlideMaster({
@@ -90,7 +90,7 @@ section("Introduction");
 {
   const s = pres.addSlide({ masterName: "DARK", sectionTitle: secCount });
   s.addText("V-MAD: evidence-grounded multi-agent debate for fake news", { placeholder: "title" });
-  s.addText("Claim-level verification, abstention, and a multimodal (image) extension\n448 Snopes25 claims · Qwen2.5-14B-Instruct · December 2026",
+  s.addText("Claim-level verification and abstention · extra: an image (multimodal) pilot\n448 Snopes25 claims · Qwen2.5-14B-Instruct · December 2026",
     { placeholder: "body" });
   addNotes(s, "V-MAD checks news claims with a short evidence-grounded debate, verifies every statement against the evidence and lets the judge say 'not enough evidence'. The last part of the talk adds images to the pipeline.");
 }
@@ -295,9 +295,15 @@ section("Results");
 }
 
 // ================================================================ 12 multimodal method
-section("Multimodal extension");
+section("Extra: image experiment");
 {
-  const s = content("Multimodal V-MAD: letting the system look at the image");
+  const d = pres.addSlide({ masterName: "DARK", sectionTitle: secCount });
+  d.addText("Extra experiment: can V-MAD use the image?", { placeholder: "title" });
+  d.addText(`A small pilot on ${MM.with_image.n} claims that are about a photo. The main results above are unchanged.`, { placeholder: "body" });
+  addNotes(d, "This is an extra experiment on top of the main result. Keep it short: about one minute for the next three slides.");
+}
+{
+  const s = content("Extra: letting V-MAD look at the image");
   const steps = [["Claim + image", HEX.dk1], ["Look (new)", HEX.accent2], ["Debate", HEX.accent1], ["Verify", HEX.accent1], ["Decide", HEX.accent1]];
   steps.forEach(([t, col], i) => {
     const x = 0.6 + i * 2.5;
@@ -346,7 +352,7 @@ section("Multimodal extension");
 
 // ================================================================ 14 multimodal examples
 {
-  const s = content("What the image added: two examples");
+  const s = content("Extra: what the image changed, two examples");
   EX.examples.slice(0, 2).forEach((e, i) => {
     const x = 0.6 + i * 6.15;
     card(s, x, 1.45, 5.95, 5.35, HEX.lt2, `example ${i + 1}`);
@@ -386,7 +392,7 @@ section("Conclusion");
 {
   const s = pres.addSlide({ masterName: "DARK", sectionTitle: secCount });
   s.addText("Verified debate beats persuasive debate", { placeholder: "title" });
-  s.addText(`83.0% vs 55.6% accuracy at 19× lower cost · abstention cuts confident errors from 76 to 26 · ${EX.conclusion}\nNext: ablations, a single-call RAG baseline, a calibrated abstention threshold and a larger image test set`,
+  s.addText(`Main result: 83.0% vs 55.6% accuracy at 19× lower cost; abstention cuts confident errors from 76 to 26\nExtra: ${EX.conclusion}\nNext: ablations, a single-call RAG baseline, a calibrated abstention threshold and a stronger vision model`,
     { placeholder: "body" });
   addNotes(s, "Code, prompts, per-claim outputs and this deck are on GitHub: github.com/JawadMohmmad06/vmad-fact-checking");
 }
