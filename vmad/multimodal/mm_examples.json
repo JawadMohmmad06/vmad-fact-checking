@@ -1,0 +1,32 @@
+{
+ "headline": "Adding the image did not improve accuracy in the pilot",
+ "takeaway": "The image helped on some claims and hurt on others. A 7B vision model misses details, and the judge trusts its description.",
+ "notes": "Both arms used the same archived evidence. Forced accuracy 80.3% text only vs 78.7% with image; the paired difference is not significant (7 vs 6 claims, exact McNemar p = 1.0). Confident errors rose from 4 to 9.",
+ "conclusion": "adding image descriptions gave no gain in a 61-claim pilot",
+ "examples": [
+  {
+   "id": "snopes25-0452",
+   "claim": "A photograph genuinely shows a 2,700-year-old Assyrian deity statue that was discovered in Iraq in 1992, intentionally buried, and uncovered again in 2023.",
+   "gold": "REAL",
+   "image": "images/snopes25-0452.jpg",
+   "w": 1200,
+   "h": 675,
+   "text_verdict": "FAKE (p=10)",
+   "image_verdict": "REAL (p=95)",
+   "saw": "a winged Assyrian relief being dug out by two people at an excavation site",
+   "rationale": "Evidence supports the claim that the statue was discovered in 1992, reburied, and uncovered again in 2023, matching the photograph showing a modern excavation."
+  },
+  {
+   "id": "snopes25-0549",
+   "claim": "A photo shared online authentically shows a view of New York City from space shortly after the 9/11 terrorist attacks.",
+   "gold": "REAL",
+   "image": "images/snopes25-0549.jpg",
+   "w": 1200,
+   "h": 675,
+   "text_verdict": "REAL (p=95)",
+   "image_verdict": "FAKE (p=10)",
+   "saw": "“no visible smoke or debris”, but the smoke plume is clearly visible in the photo. The vision model missed it.",
+   "rationale": "The image lacks visible destruction or smoke, contradicting evidence of post-9/11 satellite views showing significant smoke plumes."
+  }
+ ]
+}

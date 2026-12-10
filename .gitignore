@@ -39,3 +39,8 @@ vmad/report_full/risk_coverage.png
 *.blg
 *.synctex.gz
 submission/V-MAD_AI_Review_Report.pdf
+
+# Claim images downloaded from Snopes pages (third-party copyright): re-create with vmad/multimodal/get_images.py
+vmad/multimodal/images/
+# Office lock files
+~$*

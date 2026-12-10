@@ -1,0 +1,954 @@
+[
+ {
+  "id": "snopes25-0037",
+  "description": {
+   "content": "The image depicts a satellite view of a desert landscape with a network of roads converging at a central point. There are several vehicles, including trucks, visible on the roads, suggesting some level of activity. The area appears to be a remote location, possibly a facility given the layout and infrastructure.",
+   "people": [],
+   "visible_text": "MAXAR",
+   "image_type": "satellite image",
+   "era_clues": "The image quality suggests it is a recent satellite image, but without specific details like date stamps or vehicle models, it's difficult to pinpoint the exact year. The vehicles appear modern, but this doesn't necessarily indicate the time period.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image shows truck activity, which aligns with the claim. However, the image is labeled as a satellite image from MAXAR, and there is no explicit mention of the date or location being Iran's Fordo nuclear facility. The claim also mentions U.S. strikes, which are not depicted in the image."
+  },
+  "text": "content: The image depicts a satellite view of a desert landscape with a network of roads converging at a central point. There are several vehicles, including trucks, visible on the roads, suggesting some level of activity. The area appears to be a remote location, possibly a facility given the layout and infrastructure. visible_text: MAXAR image_type: satellite image era_clues: The image quality suggests it is a recent satellite image, but without specific details like date stamps or vehicle models, it's difficult to pinpoint the exact year. The vehicles appear modern, but this doesn't necessarily indicate the time period. manipulation_signs: None visible matches_claim: The image shows truck activity, which aligns with the claim. However, the image is labeled as a satellite image from MAXAR, and there is no explicit mention of the date or location being Iran's Fordo nuclear facility. The claim also mentions U.S. strikes, which are not depicted in the image.",
+  "tokens": 1493
+ },
+ {
+  "id": "snopes25-0058",
+  "description": {
+   "content": "The image shows a person crouching behind camouflage netting, aiming a rifle. The setting appears to be an outdoor event with military equipment and tents in the background. The person is wearing athletic attire and sneakers.",
+   "people": [],
+   "visible_text": "",
+   "image_type": "photo",
+   "era_clues": "The clothing style and equipment suggest a modern setting, but the specific year is not discernible from the image alone.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does not match the claim as it is dated June 2025, whereas the claim suggests a recent event. Additionally, the image does not feature U.S. Rep. Marjorie Taylor Greene."
+  },
+  "text": "content: The image shows a person crouching behind camouflage netting, aiming a rifle. The setting appears to be an outdoor event with military equipment and tents in the background. The person is wearing athletic attire and sneakers. image_type: photo era_clues: The clothing style and equipment suggest a modern setting, but the specific year is not discernible from the image alone. manipulation_signs: None visible matches_claim: The image does not match the claim as it is dated June 2025, whereas the claim suggests a recent event. Additionally, the image does not feature U.S. Rep. Marjorie Taylor Greene.",
+  "tokens": 1447
+ },
+ {
+  "id": "snopes25-0116",
+  "description": {
+   "content": "The image shows multiple soldiers in military uniforms lying on the floor in what appears to be a large indoor space, possibly a warehouse or hangar. The soldiers are resting on mats, and there are various objects around them such as chairs, tables, and equipment. The setting suggests they are in a temporary or makeshift accommodation.",
+   "people": [],
+   "visible_text": "Gavin Newsom @GavinNewsom You sent your troops here without fuel, food, water or a place to sleep. Here they are — being forced to sleep on the floor, piled on top of one another. If anyone is treating our troops disrespectfully, it is you @realDonaldTrump.",
+   "image_type": "screenshot of a social media post",
+   "era_clues": "The clothing style and equipment suggest a modern era, but the exact year cannot be determined from the image alone. The quality and color saturation appear consistent with recent photography.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image shows soldiers sleeping on the floor, which aligns with part of the claim. However, the claim specifies 'Los Angeles protests in June 2025,' which is not supported by the image. The image does not provide information about the location or date."
+  },
+  "text": "content: The image shows multiple soldiers in military uniforms lying on the floor in what appears to be a large indoor space, possibly a warehouse or hangar. The soldiers are resting on mats, and there are various objects around them such as chairs, tables, and equipment. The setting suggests they are in a temporary or makeshift accommodation. visible_text: Gavin Newsom @GavinNewsom You sent your troops here without fuel, food, water or a place to sleep. Here they are — being forced to sleep on the floor, piled on top of one another. If anyone is treating our troops disrespectfully, it is you @realDonaldTrump. image_type: screenshot of a social media post era_clues: The clothing style and equipment suggest a modern era, but the exact year cannot be determined from the image alone. The quality and color saturation appear consistent with recent photography. manipulation_signs: None visible matches_claim: The image shows soldiers sleeping on the floor, which aligns with part of the claim. However, the claim specifies 'Los Angeles protests in June 2025,' which is not supported by the image. The image does not provide information about the location or date.",
+  "tokens": 1537
+ },
+ {
+  "id": "snopes25-0123",
+  "description": {
+   "content": "The image shows a man in a dark blue suit climbing a set of metal stairs. The background appears to be outdoors, possibly near an aircraft, given the structure of the stairs. The man is holding onto the railing for support as he ascends.",
+   "people": [
+    "Donald Trump"
+   ],
+   "visible_text": "",
+   "image_type": "photo",
+   "era_clues": "The clothing style suggests a recent era, but without more context, it's difficult to pinpoint the exact year. The image quality and color suggest it could be from the late 20th or early 21st century.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does not provide information about the date or the authenticity of the video and photos. It only shows a man climbing stairs, which does not confirm or deny the claim about him stumbling."
+  },
+  "text": "content: The image shows a man in a dark blue suit climbing a set of metal stairs. The background appears to be outdoors, possibly near an aircraft, given the structure of the stairs. The man is holding onto the railing for support as he ascends. people: ['Donald Trump'] image_type: photo era_clues: The clothing style suggests a recent era, but without more context, it's difficult to pinpoint the exact year. The image quality and color suggest it could be from the late 20th or early 21st century. manipulation_signs: None visible matches_claim: The image does not provide information about the date or the authenticity of the video and photos. It only shows a man climbing stairs, which does not confirm or deny the claim about him stumbling.",
+  "tokens": 1464
+ },
+ {
+  "id": "snopes25-0140",
+  "description": {
+   "content": "The image shows a woman pushing a stroller with a child on a sidewalk next to parked cars and a street sign. The setting appears to be urban, with a white building and a black metal fence in the background.",
+   "people": [
+    "Diana Spencer"
+   ],
+   "visible_text": "Ring road A3217\nThe North (A1M)\nWest End\nAylesbury (A41)",
+   "image_type": "photo",
+   "era_clues": "Clothing style, car models, and the black-and-white format suggest the image is from the late 20th century, likely the 1980s.",
+   "manipulation_signs": "none visible",
+   "matches_claim": "The image shows a woman pushing a stroller, which aligns with the claim that she was a nanny. However, the claim specifies 'young Diana Spencer,' and the image does not provide enough detail to confirm her age or identity definitively."
+  },
+  "text": "content: The image shows a woman pushing a stroller with a child on a sidewalk next to parked cars and a street sign. The setting appears to be urban, with a white building and a black metal fence in the background. people: ['Diana Spencer'] visible_text: Ring road A3217\nThe North (A1M)\nWest End\nAylesbury (A41) image_type: photo era_clues: Clothing style, car models, and the black-and-white format suggest the image is from the late 20th century, likely the 1980s. manipulation_signs: none visible matches_claim: The image shows a woman pushing a stroller, which aligns with the claim that she was a nanny. However, the claim specifies 'young Diana Spencer,' and the image does not provide enough detail to confirm her age or identity definitively.",
+  "tokens": 1820
+ },
+ {
+  "id": "snopes25-0147",
+  "description": {
+   "content": "The image shows two men standing close together, both dressed formally in suits. The background appears dark, suggesting an indoor setting, possibly at an event or gathering. The image has a vintage quality, indicated by the clothing style and the overall tone.",
+   "people": [
+    "Donald Trump",
+    "Jeffrey Epstein"
+   ],
+   "visible_text": "@elonmusk\nTime to drop the really big bomb:\n@realDonaldTrump is in the Epstein files. That is the real reason they have not been made public.\nHave a nice day, DJT!\n12:10 PM · Jun 5, 2025 · 76.6M Views",
+   "image_type": "screenshot of a social media post",
+   "era_clues": "Clothing styles suggest the photo could be from the late 1990s or early 2000s. The image quality and color saturation are consistent with that era.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does show two men who appear to be Donald Trump and Jeffrey Epstein, but the claim specifies the year as 1997, while the image suggests a later time period based on the clothing and image quality."
+  },
+  "text": "content: The image shows two men standing close together, both dressed formally in suits. The background appears dark, suggesting an indoor setting, possibly at an event or gathering. The image has a vintage quality, indicated by the clothing style and the overall tone. people: ['Donald Trump', 'Jeffrey Epstein'] visible_text: @elonmusk\nTime to drop the really big bomb:\n@realDonaldTrump is in the Epstein files. That is the real reason they have not been made public.\nHave a nice day, DJT!\n12:10 PM · Jun 5, 2025 · 76.6M Views image_type: screenshot of a social media post era_clues: Clothing styles suggest the photo could be from the late 1990s or early 2000s. The image quality and color saturation are consistent with that era. manipulation_signs: None visible matches_claim: The image does show two men who appear to be Donald Trump and Jeffrey Epstein, but the claim specifies the year as 1997, while the image suggests a later time period based on the clothing and image quality.",
+  "tokens": 1530
+ },
+ {
+  "id": "snopes25-0157",
+  "description": {
+   "content": "The image features a yellow circle with a black arrow pointing upwards, resembling a dollar sign, set against a background that appears to be a page from a dictionary or book. The letters 'i.e.' and 'e.g.' are repeated around the circle in a stylized manner.",
+   "people": [],
+   "visible_text": "i.e. i.e. e.g. e.g.",
+   "image_type": "illustration",
+   "era_clues": "The background suggests a vintage or old-fashioned style, possibly indicating the image is not modern.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does not provide textual information about the meanings of 'i.e.' and 'e.g.', so it cannot verify the accuracy of the claim."
+  },
+  "text": "content: The image features a yellow circle with a black arrow pointing upwards, resembling a dollar sign, set against a background that appears to be a page from a dictionary or book. The letters 'i.e.' and 'e.g.' are repeated around the circle in a stylized manner. visible_text: i.e. i.e. e.g. e.g. image_type: illustration era_clues: The background suggests a vintage or old-fashioned style, possibly indicating the image is not modern. manipulation_signs: None visible matches_claim: The image does not provide textual information about the meanings of 'i.e.' and 'e.g.', so it cannot verify the accuracy of the claim.",
+  "tokens": 1440
+ },
+ {
+  "id": "snopes25-0216",
+  "description": {
+   "content": "The image shows a man in a blue suit and tie waving with his right hand. He appears to be outdoors, possibly near a building with classical architecture. The man is smiling and looking towards the camera.",
+   "people": [
+    "Donald Trump"
+   ],
+   "visible_text": "",
+   "image_type": "photo",
+   "era_clues": "The man is wearing a modern suit, suggesting the photo was taken recently. The classical architecture in the background suggests a formal setting, possibly governmental.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does not show any text or context related to a Truth Social post or a specific date. It only depicts a man waving, which does not align with the claim about a post wishing a happy Memorial Day."
+  },
+  "text": "content: The image shows a man in a blue suit and tie waving with his right hand. He appears to be outdoors, possibly near a building with classical architecture. The man is smiling and looking towards the camera. people: ['Donald Trump'] image_type: photo era_clues: The man is wearing a modern suit, suggesting the photo was taken recently. The classical architecture in the background suggests a formal setting, possibly governmental. manipulation_signs: None visible matches_claim: The image does not show any text or context related to a Truth Social post or a specific date. It only depicts a man waving, which does not align with the claim about a post wishing a happy Memorial Day.",
+  "tokens": 1459
+ },
+ {
+  "id": "snopes25-0249",
+  "description": {
+   "content": "The image shows a smartphone displaying the logo and name 'AstraZeneca' on its screen. The background appears to be a stock market chart with red and green candlesticks.",
+   "people": [],
+   "visible_text": "AstraZeneca",
+   "image_type": "photo",
+   "era_clues": "The image quality suggests it is a recent photo, likely taken in the current era given the smartphone design and the style of the stock market chart.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does not show any text or information related to the claim about the meaning of 'AstraZeneca' in Latin. It only displays the company's logo and name."
+  },
+  "text": "content: The image shows a smartphone displaying the logo and name 'AstraZeneca' on its screen. The background appears to be a stock market chart with red and green candlesticks. visible_text: AstraZeneca image_type: photo era_clues: The image quality suggests it is a recent photo, likely taken in the current era given the smartphone design and the style of the stock market chart. manipulation_signs: None visible matches_claim: The image does not show any text or information related to the claim about the meaning of 'AstraZeneca' in Latin. It only displays the company's logo and name.",
+  "tokens": 1654
+ },
+ {
+  "id": "snopes25-0262",
+  "description": {
+   "content": "The image depicts a nighttime scene of a cityscape with illuminated buildings, including a prominent dome structure. In the sky above, there appears to be a glowing, phoenix-like shape, possibly representing a volcanic eruption. The background shows a lit landscape, suggesting a view from a coastal area.",
+   "people": [],
+   "visible_text": "",
+   "image_type": "photo",
+   "era_clues": "The image quality suggests it was taken in modern times, as indicated by the clarity and lighting. There are no visible clues about the specific era based on clothing or vehicles.",
+   "manipulation_signs": "There are no obvious signs of editing or AI generation. The glowing shape in the sky could be a result of a volcanic eruption or a creative effect added during post-processing.",
+   "matches_claim": "The image shows a glowing shape in the sky that resembles a phoenix, but it is unclear if this is an authentic capture of a volcanic eruption or a creative effect. The claim cannot be fully verified without additional context."
+  },
+  "text": "content: The image depicts a nighttime scene of a cityscape with illuminated buildings, including a prominent dome structure. In the sky above, there appears to be a glowing, phoenix-like shape, possibly representing a volcanic eruption. The background shows a lit landscape, suggesting a view from a coastal area. image_type: photo era_clues: The image quality suggests it was taken in modern times, as indicated by the clarity and lighting. There are no visible clues about the specific era based on clothing or vehicles. manipulation_signs: There are no obvious signs of editing or AI generation. The glowing shape in the sky could be a result of a volcanic eruption or a creative effect added during post-processing. matches_claim: The image shows a glowing shape in the sky that resembles a phoenix, but it is unclear if this is an authentic capture of a volcanic eruption or a creative effect. The claim cannot be fully verified without additional context.",
+  "tokens": 1479
+ },
+ {
+  "id": "snopes25-0278",
+  "description": {
+   "content": "The image shows two iRobot Roomba robot vacuums displayed in a retail store setting. The vacuums are positioned on a stand with promotional materials and a large green sign that reads 'iRobot.'",
+   "people": [],
+   "visible_text": "Holds\n60 DAYS\ndust, dirt & debris\nDouble the clean with one machine\niRobot",
+   "image_type": "photo",
+   "era_clues": "The image appears to be from a modern retail environment, likely within the last decade given the design and technology of the Roomba models.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does not show any people inside homes or any social media posts. It only displays Roomba robots in a retail setting."
+  },
+  "text": "content: The image shows two iRobot Roomba robot vacuums displayed in a retail store setting. The vacuums are positioned on a stand with promotional materials and a large green sign that reads 'iRobot.' visible_text: Holds\n60 DAYS\ndust, dirt & debris\nDouble the clean with one machine\niRobot image_type: photo era_clues: The image appears to be from a modern retail environment, likely within the last decade given the design and technology of the Roomba models. manipulation_signs: None visible matches_claim: The image does not show any people inside homes or any social media posts. It only displays Roomba robots in a retail setting.",
+  "tokens": 1440
+ },
+ {
+  "id": "snopes25-0340",
+  "description": {
+   "content": "The image shows a person dressed in papal attire, including a white robe, a gold cross necklace, and a golden mitre. The individual is seated on an ornate chair with red upholstery and gold detailing. The background features rich, dark curtains and a gold-framed panel. The person's hand is raised, pointing upwards.",
+   "people": [
+    "Donald Trump"
+   ],
+   "visible_text": "",
+   "image_type": "collage",
+   "era_clues": "The clothing and setting suggest a modern era, but the image appears to be digitally manipulated for artistic effect.",
+   "manipulation_signs": "The hand appears to be edited, with a blurred and unnatural appearance, suggesting digital manipulation. The overall composition and lighting also seem to have been altered.",
+   "matches_claim": "The image matches the claim by showing a person dressed as Pope, but it does not provide information about the date or platform mentioned in the claim."
+  },
+  "text": "content: The image shows a person dressed in papal attire, including a white robe, a gold cross necklace, and a golden mitre. The individual is seated on an ornate chair with red upholstery and gold detailing. The background features rich, dark curtains and a gold-framed panel. The person's hand is raised, pointing upwards. people: ['Donald Trump'] image_type: collage era_clues: The clothing and setting suggest a modern era, but the image appears to be digitally manipulated for artistic effect. manipulation_signs: The hand appears to be edited, with a blurred and unnatural appearance, suggesting digital manipulation. The overall composition and lighting also seem to have been altered. matches_claim: The image matches the claim by showing a person dressed as Pope, but it does not provide information about the date or platform mentioned in the claim.",
+  "tokens": 1470
+ },
+ {
+  "id": "snopes25-0350",
+  "description": {
+   "content": "The image shows a group of children gathered around a table, with one adult seated among them. The adult appears to be showing a collectible card to the children. The setting seems to be indoors, possibly at a public event, given the presence of a crowd in the background. The atmosphere suggests a casual and friendly interaction.",
+   "people": [
+    "Donald Trump"
+   ],
+   "visible_text": "MAKE AMERICA GREAT AGAIN",
+   "image_type": "photo",
+   "era_clues": "The clothing style and the quality of the image suggest it was taken in a recent era, likely within the last few years. The 'MAKE AMERICA GREAT AGAIN' hat indicates a political context, but the specific year is not discernible from the image alone.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does not show an authentic photograph from the White House Easter event in April 2025. It also does not depict a collectible card with a photograph of the assassination attempt targeting U.S. President Donald Trump in July 2024. The card shown appears to be a generic collectible card, and there is no evidence of an assassination attempt depicted on it."
+  },
+  "text": "content: The image shows a group of children gathered around a table, with one adult seated among them. The adult appears to be showing a collectible card to the children. The setting seems to be indoors, possibly at a public event, given the presence of a crowd in the background. The atmosphere suggests a casual and friendly interaction. people: ['Donald Trump'] visible_text: MAKE AMERICA GREAT AGAIN image_type: photo era_clues: The clothing style and the quality of the image suggest it was taken in a recent era, likely within the last few years. The 'MAKE AMERICA GREAT AGAIN' hat indicates a political context, but the specific year is not discernible from the image alone. manipulation_signs: None visible matches_claim: The image does not show an authentic photograph from the White House Easter event in April 2025. It also does not depict a collectible card with a photograph of the assassination attempt targeting U.S. President Donald Trump in July 2024. The card shown appears to be a generic collectible card, and there is no evidence of an assassination attempt depicted on it.",
+  "tokens": 1550
+ },
+ {
+  "id": "snopes25-0352",
+  "description": {
+   "content": "The image shows a tombstone in a cemetery setting. The tombstone is black with white lettering and features a cross at the top. The surrounding area includes grass and other tombstones in the background.",
+   "people": [],
+   "visible_text": "EMILY E. DODSWORTH, NOV. 10 - NOV. 12 1910. ADIEU SWEET BABE, SHORT WAS THY STAY JUST LOOKED AROUND THEN CALLED AWAY. MINNIE G. DODSWORTH 1910 - 2011",
+   "image_type": "photo",
+   "era_clues": "The tombstone style suggests a historical period, but the image quality and clarity do not provide specific clues about the exact era. The tombstone itself appears to be from a time before modern digital photography techniques.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image shows two tombstones with dates that span over 100 years, which aligns with the claim. However, the image does not provide information about the individuals or their identities."
+  },
+  "text": "content: The image shows a tombstone in a cemetery setting. The tombstone is black with white lettering and features a cross at the top. The surrounding area includes grass and other tombstones in the background. visible_text: EMILY E. DODSWORTH, NOV. 10 - NOV. 12 1910. ADIEU SWEET BABE, SHORT WAS THY STAY JUST LOOKED AROUND THEN CALLED AWAY. MINNIE G. DODSWORTH 1910 - 2011 image_type: photo era_clues: The tombstone style suggests a historical period, but the image quality and clarity do not provide specific clues about the exact era. The tombstone itself appears to be from a time before modern digital photography techniques. manipulation_signs: None visible matches_claim: The image shows two tombstones with dates that span over 100 years, which aligns with the claim. However, the image does not provide information about the individuals or their identities.",
+  "tokens": 1515
+ },
+ {
+  "id": "snopes25-0364",
+  "description": {
+   "content": "The image shows two individuals seated in what appears to be a formal setting, possibly a funeral or memorial service. The person on the left is wearing a dark suit and tie, while the person on the right is dressed in black. Both appear to be engaged in a solemn activity, holding what looks like a booklet or program.",
+   "people": [
+    "Donald Trump",
+    "Melania Trump"
+   ],
+   "visible_text": "",
+   "image_type": "photo",
+   "era_clues": "The clothing style suggests a recent era, likely the late 2010s or early 2020s, based on the fashion and the quality of the image.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does not provide evidence that the person on the left fell asleep. It shows them seated and holding a booklet, which could indicate they are attending a formal event. The date mentioned in the claim (April 26, 2025) is incorrect as the event took place in 2019."
+  },
+  "text": "content: The image shows two individuals seated in what appears to be a formal setting, possibly a funeral or memorial service. The person on the left is wearing a dark suit and tie, while the person on the right is dressed in black. Both appear to be engaged in a solemn activity, holding what looks like a booklet or program. people: ['Donald Trump', 'Melania Trump'] image_type: photo era_clues: The clothing style suggests a recent era, likely the late 2010s or early 2020s, based on the fashion and the quality of the image. manipulation_signs: None visible matches_claim: The image does not provide evidence that the person on the left fell asleep. It shows them seated and holding a booklet, which could indicate they are attending a formal event. The date mentioned in the claim (April 26, 2025) is incorrect as the event took place in 2019.",
+  "tokens": 1714
+ },
+ {
+  "id": "snopes25-0371",
+  "description": {
+   "content": "The image shows a large excavation scene where a massive fossilized bone, likely part of a mammoth's trunk, is being lifted by a crane. A crowd of onlookers, including adults and children, stands around the site, observing the operation. The background features a clear sky and open farmland.",
+   "people": [],
+   "visible_text": "",
+   "image_type": "photo",
+   "era_clues": "The clothing styles suggest a modern setting, but the presence of a crane and the nature of the activity imply a recent archaeological dig. The image quality and color suggest it was taken recently.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image shows a large fossilized bone that could be part of a mammoth's trunk, but it does not specify the location as Michigan or the year 2015."
+  },
+  "text": "content: The image shows a large excavation scene where a massive fossilized bone, likely part of a mammoth's trunk, is being lifted by a crane. A crowd of onlookers, including adults and children, stands around the site, observing the operation. The background features a clear sky and open farmland. image_type: photo era_clues: The clothing styles suggest a modern setting, but the presence of a crane and the nature of the activity imply a recent archaeological dig. The image quality and color suggest it was taken recently. manipulation_signs: None visible matches_claim: The image shows a large fossilized bone that could be part of a mammoth's trunk, but it does not specify the location as Michigan or the year 2015.",
+  "tokens": 1455
+ },
+ {
+  "id": "snopes25-0381",
+  "description": {
+   "content": "The image shows a person wearing protective goggles and holding a bottle labeled 'Pure Castile Soap.' The background is a solid blue color, and there appears to be some smoke or mist around the bottle.",
+   "people": [
+    "Emanuel Bronner"
+   ],
+   "visible_text": "PURE CASTILE SOAP",
+   "image_type": "photo",
+   "era_clues": "The clothing style and the quality of the image suggest it could be from the mid-20th century, but without more context, it's difficult to pinpoint the exact era.",
+   "manipulation_signs": "There are no obvious signs of editing or AI generation in the image. The hands appear natural, and the lighting is consistent throughout.",
+   "matches_claim": "The image shows a person holding a bottle of soap, which aligns with the claim that it might depict the founder of Dr. Bronner's Magic Soap. However, the claim specifies 'Dr. Bronner's Magic Soap,' while the bottle in the image is labeled 'Pure Castile Soap.'"
+  },
+  "text": "content: The image shows a person wearing protective goggles and holding a bottle labeled 'Pure Castile Soap.' The background is a solid blue color, and there appears to be some smoke or mist around the bottle. people: ['Emanuel Bronner'] visible_text: PURE CASTILE SOAP image_type: photo era_clues: The clothing style and the quality of the image suggest it could be from the mid-20th century, but without more context, it's difficult to pinpoint the exact era. manipulation_signs: There are no obvious signs of editing or AI generation in the image. The hands appear natural, and the lighting is consistent throughout. matches_claim: The image shows a person holding a bottle of soap, which aligns with the claim that it might depict the founder of Dr. Bronner's Magic Soap. However, the claim specifies 'Dr. Bronner's Magic Soap,' while the bottle in the image is labeled 'Pure Castile Soap.'",
+  "tokens": 1485
+ },
+ {
+  "id": "snopes25-0393",
+  "description": {
+   "content": "The image shows a large bronze statue of a McDonald's Quarter Pounder with Cheese burger placed on a stone pedestal. The background includes a clear sky, some trees, and part of a building that appears to be a McDonald's restaurant. The statue is situated outdoors on a paved area.",
+   "people": [],
+   "visible_text": "The Quarter Pounder with Cheese\ncalidum et delicace succorum\nMcDonald's",
+   "image_type": "photo",
+   "era_clues": "The image quality suggests it was taken recently, as there are no signs of old-fashioned technology or clothing styles. The colors are vibrant, indicating good lighting conditions.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does show a statue of a McDonald's Quarter Pounder with Cheese, but it does not specify the location as South Dakota."
+  },
+  "text": "content: The image shows a large bronze statue of a McDonald's Quarter Pounder with Cheese burger placed on a stone pedestal. The background includes a clear sky, some trees, and part of a building that appears to be a McDonald's restaurant. The statue is situated outdoors on a paved area. visible_text: The Quarter Pounder with Cheese\ncalidum et delicace succorum\nMcDonald's image_type: photo era_clues: The image quality suggests it was taken recently, as there are no signs of old-fashioned technology or clothing styles. The colors are vibrant, indicating good lighting conditions. manipulation_signs: None visible matches_claim: The image does show a statue of a McDonald's Quarter Pounder with Cheese, but it does not specify the location as South Dakota.",
+  "tokens": 1454
+ },
+ {
+  "id": "snopes25-0414",
+  "description": {
+   "content": "The image shows a group of children gathered around a table, with one adult holding a collectible card. The setting appears to be outdoors, possibly during a public event, as there are flowers and a decorative basket on the table. The adult is wearing a suit and tie, and the children are dressed in casual clothing.",
+   "people": [
+    "Donald Trump"
+   ],
+   "visible_text": "MAKE AMERICA GREAT AGAIN",
+   "image_type": "photo",
+   "era_clues": "The clothing style suggests a recent era, but the exact year cannot be determined from the image alone.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does not show an authentic photograph from the White House Easter event in April 2025. It also does not depict a collectible card with a photograph of the assassination attempt targeting U.S. President Donald Trump in July 2024."
+  },
+  "text": "content: The image shows a group of children gathered around a table, with one adult holding a collectible card. The setting appears to be outdoors, possibly during a public event, as there are flowers and a decorative basket on the table. The adult is wearing a suit and tie, and the children are dressed in casual clothing. people: ['Donald Trump'] visible_text: MAKE AMERICA GREAT AGAIN image_type: photo era_clues: The clothing style suggests a recent era, but the exact year cannot be determined from the image alone. manipulation_signs: None visible matches_claim: The image does not show an authentic photograph from the White House Easter event in April 2025. It also does not depict a collectible card with a photograph of the assassination attempt targeting U.S. President Donald Trump in July 2024.",
+  "tokens": 1750
+ },
+ {
+  "id": "snopes25-0430",
+  "description": {
+   "content": "The image shows an advertisement displayed inside a public transportation vehicle, likely a bus or train. The ad features a yellow background with text and images of iPhone screens. The text reads 'One for every member of your polycule.' Below that, it states 'Re-introducing the iPhone 12, 13, 14, and 15, refurbished.'",
+   "people": [],
+   "visible_text": "One for every member\nof your polycule.\nRe-introducing the iPhone 12, 13, 14, and 15, refurbished.",
+   "image_type": "photo",
+   "era_clues": "The image quality suggests it was taken in recent times, as it clearly displays modern smartphones and text style. There are no visible clues indicating a specific era beyond the current time period.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image shows the advertisement for refurbished iPhones with the tagline 'One for every member of your polycule.' However, the claim does not specify the exact models mentioned in the ad."
+  },
+  "text": "content: The image shows an advertisement displayed inside a public transportation vehicle, likely a bus or train. The ad features a yellow background with text and images of iPhone screens. The text reads 'One for every member of your polycule.' Below that, it states 'Re-introducing the iPhone 12, 13, 14, and 15, refurbished.' visible_text: One for every member\nof your polycule.\nRe-introducing the iPhone 12, 13, 14, and 15, refurbished. image_type: photo era_clues: The image quality suggests it was taken in recent times, as it clearly displays modern smartphones and text style. There are no visible clues indicating a specific era beyond the current time period. manipulation_signs: None visible matches_claim: The image shows the advertisement for refurbished iPhones with the tagline 'One for every member of your polycule.' However, the claim does not specify the exact models mentioned in the ad.",
+  "tokens": 1507
+ },
+ {
+  "id": "snopes25-0452",
+  "description": {
+   "content": "The image shows a large stone relief sculpture of a winged deity, likely from ancient Assyria, being worked on by two individuals in a excavation site. The sculpture appears to be partially unearthed, with one person standing and another kneeling beside it, possibly cleaning or examining the artifact.",
+   "people": [],
+   "visible_text": "",
+   "image_type": "photo",
+   "era_clues": "The clothing style suggests a modern setting, but the presence of the ancient sculpture indicates a historical context. The image quality and color suggest it is a recent photograph.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does not provide information about the age of the statue, its burial date, or the year of its discovery. It also does not confirm the location as Iraq. The image shows a modern-day scene of an archaeological excavation."
+  },
+  "text": "content: The image shows a large stone relief sculpture of a winged deity, likely from ancient Assyria, being worked on by two individuals in a excavation site. The sculpture appears to be partially unearthed, with one person standing and another kneeling beside it, possibly cleaning or examining the artifact. image_type: photo era_clues: The clothing style suggests a modern setting, but the presence of the ancient sculpture indicates a historical context. The image quality and color suggest it is a recent photograph. manipulation_signs: None visible matches_claim: The image does not provide information about the age of the statue, its burial date, or the year of its discovery. It also does not confirm the location as Iraq. The image shows a modern-day scene of an archaeological excavation.",
+  "tokens": 1471
+ },
+ {
+  "id": "snopes25-0470",
+  "description": {
+   "content": "The image shows a cross-section of Venice, Italy, revealing its unique construction method. The top part displays iconic Venetian architecture, including St. Mark's Campanile and Santa Maria della Salute, while the bottom part illustrates the wooden piles and logs that support the city's foundations beneath the water.",
+   "people": [],
+   "visible_text": "",
+   "image_type": "illustration",
+   "era_clues": "The image appears to be a modern illustration, as it includes elements like boats and detailed architectural drawings typical of contemporary depictions of Venice.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does show the underwater foundation of Venice but does not depict it accurately in terms of scale or detail. It is an artistic representation rather than a factual depiction."
+  },
+  "text": "content: The image shows a cross-section of Venice, Italy, revealing its unique construction method. The top part displays iconic Venetian architecture, including St. Mark's Campanile and Santa Maria della Salute, while the bottom part illustrates the wooden piles and logs that support the city's foundations beneath the water. image_type: illustration era_clues: The image appears to be a modern illustration, as it includes elements like boats and detailed architectural drawings typical of contemporary depictions of Venice. manipulation_signs: None visible matches_claim: The image does show the underwater foundation of Venice but does not depict it accurately in terms of scale or detail. It is an artistic representation rather than a factual depiction.",
+  "tokens": 1429
+ },
+ {
+  "id": "snopes25-0474",
+  "description": {
+   "content": "The image features a man in a suit and tie, likely a school principal, speaking about three students who were taken by ICE. The background includes handwritten-style text, possibly part of a letter or document. The content discusses the students' legal actions and their family's history.",
+   "people": [],
+   "visible_text": "Message from the Sackets Harbor Principal\nAs the principal of these students, I need to speak plainly.\nOur three students who were taken by ICE were doing everything right. They had declared themselves to immigration judges, attended court on their assigned dates, and were following the legal process.\nThey are not criminals. They have no ties to any criminal activity. They are loved in their classrooms. Their family has worked at the nearby \"Old McDonald’s\" petting zoo and dairy farm for 15 years.\nWhen I think of my third grader's experience, my stomach twists and it is hard to breathe.",
+   "image_type": "screenshot of a social media post",
+   "era_clues": "The image quality suggests a modern setting, but the handwritten-style text gives a historical feel. The clothing style appears contemporary.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does show a message from a school principal in Sackets Harbor, New York, discussing the situation of three students taken by ICE. However, it does not explicitly call for the release of the students and their mother."
+  },
+  "text": "content: The image features a man in a suit and tie, likely a school principal, speaking about three students who were taken by ICE. The background includes handwritten-style text, possibly part of a letter or document. The content discusses the students' legal actions and their family's history. visible_text: Message from the Sackets Harbor Principal\nAs the principal of these students, I need to speak plainly.\nOur three students who were taken by ICE were doing everything right. They had declared themselves to immigration judges, attended court on their assigned dates, and were following the legal process.\nThey are not criminals. They have no ties to any criminal activity. They are loved in their classrooms. Their family has worked at the nearby \"Old McDonald’s\" petting zoo and dairy farm for 15 years.\nWhen I think of my third grader's experience, my stomach twists and it is hard to breathe. image_type: screenshot of a social media post era_clues: The image quality suggests a modern setting, but the handwritten-style text gives a historical feel. The clothing style appears contemporary. manipulation_signs: None visible matches_claim: The image does show a message from a school principal in Sackets Harbor, New York, discussing the situation of three students taken by ICE. However, it does not explicitly call for the release of the students and their mother.",
+  "tokens": 1589
+ },
+ {
+  "id": "snopes25-0480",
+  "description": {
+   "content": "The image features a collage-style composition with multiple postage stamps in the background and a central photograph of a woman in historical attire. The stamps depict individuals associated with the Underground Railroad, including William Still, Catherine Coffin Force, and Harriet Tubman. The text on the stamps includes phrases like 'Black/White Cooperation,' 'Trust/Danger,' 'Flight/Faith,' 'Courage/Risk,' 'Defiance/Hope,' and 'Underground Railroad/USA.'",
+   "people": [
+    "William Still",
+    "Catherine Coffin Force",
+    "Harriet Tubman"
+   ],
+   "visible_text": "BLACK/WHITE COOPERATION TRUST/DANGER FLIGHT/FAITH COURAGE/RISK DEFiance/HOPE UNDERGROUND RAILROAD/USA",
+   "image_type": "collage",
+   "era_clues": "The clothing style and the black-and-white format suggest the image is from a historical period, likely the late 19th or early 20th century.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does show a stamp with Harriet Tubman's face, but it does not provide information about a National Park Service web page being edited. The image does not confirm or deny the claim about the web page."
+  },
+  "text": "content: The image features a collage-style composition with multiple postage stamps in the background and a central photograph of a woman in historical attire. The stamps depict individuals associated with the Underground Railroad, including William Still, Catherine Coffin Force, and Harriet Tubman. The text on the stamps includes phrases like 'Black/White Cooperation,' 'Trust/Danger,' 'Flight/Faith,' 'Courage/Risk,' 'Defiance/Hope,' and 'Underground Railroad/USA.' people: ['William Still', 'Catherine Coffin Force', 'Harriet Tubman'] visible_text: BLACK/WHITE COOPERATION TRUST/DANGER FLIGHT/FAITH COURAGE/RISK DEFiance/HOPE UNDERGROUND RAILROAD/USA image_type: collage era_clues: The clothing style and the black-and-white format suggest the image is from a historical period, likely the late 19th or early 20th century. manipulation_signs: None visible matches_claim: The image does show a stamp with Harriet Tubman's face, but it does not provide information about a National Park Service web page being edited. The image does not confirm or deny the claim about the web page.",
+  "tokens": 1565
+ },
+ {
+  "id": "snopes25-0525",
+  "description": {
+   "content": "The image shows a person taking a selfie in a salon setting. The individual is seated on a black salon chair and holding a smartphone with a pop socket. The background includes other people working at a counter and shelves with hair products. The person is wearing a black T-shirt with white text.",
+   "people": [],
+   "visible_text": "MAKE AMERICA BLONDE AGAIN",
+   "image_type": "photo",
+   "era_clues": "The clothing style and salon equipment suggest a modern setting. The image quality and color appear consistent with contemporary photography.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image shows a person wearing a T-shirt with the text 'MAKE AMERICA BLONDE AGAIN,' but it does not confirm the identity of the person as White House Press Secretary Karoline Leavitt."
+  },
+  "text": "content: The image shows a person taking a selfie in a salon setting. The individual is seated on a black salon chair and holding a smartphone with a pop socket. The background includes other people working at a counter and shelves with hair products. The person is wearing a black T-shirt with white text. visible_text: MAKE AMERICA BLONDE AGAIN image_type: photo era_clues: The clothing style and salon equipment suggest a modern setting. The image quality and color appear consistent with contemporary photography. manipulation_signs: None visible matches_claim: The image shows a person wearing a T-shirt with the text 'MAKE AMERICA BLONDE AGAIN,' but it does not confirm the identity of the person as White House Press Secretary Karoline Leavitt.",
+  "tokens": 1452
+ },
+ {
+  "id": "snopes25-0531",
+  "description": {
+   "content": "The image shows a snowy owl perched on a wooden post against a clear blue sky. The owl has a distinctive pattern of white feathers with black streaks and bright orange coloring on its head and wings.",
+   "people": [],
+   "visible_text": "",
+   "image_type": "photo",
+   "era_clues": "The image appears to be a modern photograph based on the clarity and style of the image.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image shows a snowy owl with bright orange coloring on its head and wings, matching part of the claim. However, the body of the owl is predominantly white with black streaks, which does not fully match the claim."
+  },
+  "text": "content: The image shows a snowy owl perched on a wooden post against a clear blue sky. The owl has a distinctive pattern of white feathers with black streaks and bright orange coloring on its head and wings. image_type: photo era_clues: The image appears to be a modern photograph based on the clarity and style of the image. manipulation_signs: None visible matches_claim: The image shows a snowy owl with bright orange coloring on its head and wings, matching part of the claim. However, the body of the owl is predominantly white with black streaks, which does not fully match the claim.",
+  "tokens": 1626
+ },
+ {
+  "id": "snopes25-0536",
+  "description": {
+   "content": "The image depicts a very winding street lined with colorful flowers and parked cars. There are several people standing on the sidewalk, and the architecture suggests a residential area. The street is steep and curving, typical of Lombard Street in San Francisco.",
+   "people": [],
+   "visible_text": "DO NOT PARK",
+   "image_type": "photo",
+   "era_clues": "Clothing styles suggest the 1970s, with vintage cars and a slightly grainy image quality indicating older photography technology.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image shows a very winding street, which aligns with the claim. However, there is no visible date or specific year, so the exact year cannot be confirmed as 1975."
+  },
+  "text": "content: The image depicts a very winding street lined with colorful flowers and parked cars. There are several people standing on the sidewalk, and the architecture suggests a residential area. The street is steep and curving, typical of Lombard Street in San Francisco. visible_text: DO NOT PARK image_type: photo era_clues: Clothing styles suggest the 1970s, with vintage cars and a slightly grainy image quality indicating older photography technology. manipulation_signs: None visible matches_claim: The image shows a very winding street, which aligns with the claim. However, there is no visible date or specific year, so the exact year cannot be confirmed as 1975.",
+  "tokens": 1435
+ },
+ {
+  "id": "snopes25-0549",
+  "description": {
+   "content": "The image shows a satellite view of a densely populated urban area with a river running through it. The landscape includes various buildings, roads, and water bodies. There is no visible smoke or debris that would suggest recent destruction.",
+   "people": [],
+   "visible_text": "",
+   "image_type": "satellite image",
+   "era_clues": "The image appears to be a modern satellite image due to the clarity and detail of the urban layout and infrastructure.",
+   "manipulation_signs": "none visible",
+   "matches_claim": "The image does not show any evidence of recent destruction or smoke, which would be expected if it were taken shortly after the 9/11 terrorist attacks."
+  },
+  "text": "content: The image shows a satellite view of a densely populated urban area with a river running through it. The landscape includes various buildings, roads, and water bodies. There is no visible smoke or debris that would suggest recent destruction. image_type: satellite image era_clues: The image appears to be a modern satellite image due to the clarity and detail of the urban layout and infrastructure. manipulation_signs: none visible matches_claim: The image does not show any evidence of recent destruction or smoke, which would be expected if it were taken shortly after the 9/11 terrorist attacks.",
+  "tokens": 1421
+ },
+ {
+  "id": "snopes25-0560",
+  "description": {
+   "content": "The image shows large red banners hanging on poles outside a building labeled 'F. KENNEDY MEMORIAL PERFORMING ARTS'. The banners feature a portrait of U.S. President Donald Trump with the text 'PRESIDENT TRUMP WELCOMES YOU' and 'MAKE AMERICA GREAT AGAIN'.",
+   "people": [
+    "Donald Trump"
+   ],
+   "visible_text": "PRESIDENT TRUMP WELCOMES YOU\nMAKE AMERICA\nGREAT AGAIN\nF. KENNEDY MEMORIAL PERFORMING ARTS",
+   "image_type": "photo",
+   "era_clues": "The image appears to be from a recent era, as the style of the banners and the quality of the photograph suggest modern times.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does show large red banners featuring U.S. President Donald Trump's face outside the F. Kennedy Center for the Performing Arts in Washington. However, the claim mentions the John F. Kennedy Center, while the image shows the F. Kennedy Memorial Performing Arts."
+  },
+  "text": "content: The image shows large red banners hanging on poles outside a building labeled 'F. KENNEDY MEMORIAL PERFORMING ARTS'. The banners feature a portrait of U.S. President Donald Trump with the text 'PRESIDENT TRUMP WELCOMES YOU' and 'MAKE AMERICA GREAT AGAIN'. people: ['Donald Trump'] visible_text: PRESIDENT TRUMP WELCOMES YOU\nMAKE AMERICA\nGREAT AGAIN\nF. KENNEDY MEMORIAL PERFORMING ARTS image_type: photo era_clues: The image appears to be from a recent era, as the style of the banners and the quality of the photograph suggest modern times. manipulation_signs: None visible matches_claim: The image does show large red banners featuring U.S. President Donald Trump's face outside the F. Kennedy Center for the Performing Arts in Washington. However, the claim mentions the John F. Kennedy Center, while the image shows the F. Kennedy Memorial Performing Arts.",
+  "tokens": 1507
+ },
+ {
+  "id": "snopes25-0568",
+  "description": {
+   "content": "The image shows a large marine animal, likely an orca, partially submerged in the ocean. The animal's dorsal fin is prominently visible above the water surface, and there is a splash of water around it, indicating movement. The background consists of a calm blue sea under a clear sky.",
+   "people": [],
+   "visible_text": "W.Hayakawa photography",
+   "image_type": "photo",
+   "era_clues": "The image appears to be a modern photograph based on the clarity and style of the image. There are no visible clues about the specific era.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image shows an animal that could be an orca, but it does not provide enough detail to confirm if it is albino or if it was taken off the coast of Hokkaido, Japan."
+  },
+  "text": "content: The image shows a large marine animal, likely an orca, partially submerged in the ocean. The animal's dorsal fin is prominently visible above the water surface, and there is a splash of water around it, indicating movement. The background consists of a calm blue sea under a clear sky. visible_text: W.Hayakawa photography image_type: photo era_clues: The image appears to be a modern photograph based on the clarity and style of the image. There are no visible clues about the specific era. manipulation_signs: None visible matches_claim: The image shows an animal that could be an orca, but it does not provide enough detail to confirm if it is albino or if it was taken off the coast of Hokkaido, Japan.",
+  "tokens": 1668
+ },
+ {
+  "id": "snopes25-0583",
+  "description": {
+   "content": "The image shows a man in formal attire, likely attending a formal event or meeting. The background includes other individuals dressed in formal wear, suggesting a professional or official setting.",
+   "people": [
+    "Elon Musk"
+   ],
+   "visible_text": "",
+   "image_type": "photo",
+   "era_clues": "The clothing style suggests a modern era, but the exact year cannot be determined from the image alone.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does not show any text or context related to the claim about Elon Musk reposting a post on X in March 2025. The image only depicts a man in formal attire at what appears to be a formal event."
+  },
+  "text": "content: The image shows a man in formal attire, likely attending a formal event or meeting. The background includes other individuals dressed in formal wear, suggesting a professional or official setting. people: ['Elon Musk'] image_type: photo era_clues: The clothing style suggests a modern era, but the exact year cannot be determined from the image alone. manipulation_signs: None visible matches_claim: The image does not show any text or context related to the claim about Elon Musk reposting a post on X in March 2025. The image only depicts a man in formal attire at what appears to be a formal event.",
+  "tokens": 1455
+ },
+ {
+  "id": "snopes25-0585",
+  "description": {
+   "content": "The image shows a satellite view of a cityscape with a large body of water on the right side. There is a significant plume of smoke rising from one part of the city, indicating a major event. The urban layout includes numerous buildings and roads, suggesting a densely populated area.",
+   "people": [],
+   "visible_text": "",
+   "image_type": "photo",
+   "era_clues": "The image quality suggests it is a recent satellite photo, as the resolution and clarity are high enough to discern specific details of the city's layout and the plume of smoke.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does show a view of a city with a large plume of smoke, which could be related to the 9/11 terrorist attacks. However, it does not provide specific details that would confirm the exact location or date."
+  },
+  "text": "content: The image shows a satellite view of a cityscape with a large body of water on the right side. There is a significant plume of smoke rising from one part of the city, indicating a major event. The urban layout includes numerous buildings and roads, suggesting a densely populated area. image_type: photo era_clues: The image quality suggests it is a recent satellite photo, as the resolution and clarity are high enough to discern specific details of the city's layout and the plume of smoke. manipulation_signs: None visible matches_claim: The image does show a view of a city with a large plume of smoke, which could be related to the 9/11 terrorist attacks. However, it does not provide specific details that would confirm the exact location or date.",
+  "tokens": 1461
+ },
+ {
+  "id": "snopes25-0586",
+  "description": {
+   "content": "The image shows a large rock formation resembling an elephant's head, situated near the ocean. The rock has distinct features that mimic an elephant's trunk and eye, set against a clear blue sky and calm sea.",
+   "people": [],
+   "visible_text": "",
+   "image_type": "photo",
+   "era_clues": "The image appears to be a modern photograph due to the clarity and color quality, but there are no specific clues indicating a particular time period.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does show a naturally formed geological feature that resembles an elephant's head, located near the ocean. However, it does not provide information about the authenticity of videos and still images shared on social media."
+  },
+  "text": "content: The image shows a large rock formation resembling an elephant's head, situated near the ocean. The rock has distinct features that mimic an elephant's trunk and eye, set against a clear blue sky and calm sea. image_type: photo era_clues: The image appears to be a modern photograph due to the clarity and color quality, but there are no specific clues indicating a particular time period. manipulation_signs: None visible matches_claim: The image does show a naturally formed geological feature that resembles an elephant's head, located near the ocean. However, it does not provide information about the authenticity of videos and still images shared on social media.",
+  "tokens": 1690
+ },
+ {
+  "id": "snopes25-0589",
+  "description": {
+   "content": "The image shows two hands clasped together, with one hand appearing older and more wrinkled than the other. The hands are resting on a wooden surface, and the person wearing the white shirt has rolled up the sleeves of their jacket.",
+   "people": [
+    "Donald Trump"
+   ],
+   "visible_text": "",
+   "image_type": "photo",
+   "era_clues": "The clothing style suggests a modern era, but the exact time cannot be determined from the image alone.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does not provide enough information to confirm or deny the authenticity of the discoloration on the back of U.S. President Donald Trump's right hand. The image only shows the hands clasped together."
+  },
+  "text": "content: The image shows two hands clasped together, with one hand appearing older and more wrinkled than the other. The hands are resting on a wooden surface, and the person wearing the white shirt has rolled up the sleeves of their jacket. people: ['Donald Trump'] image_type: photo era_clues: The clothing style suggests a modern era, but the exact time cannot be determined from the image alone. manipulation_signs: None visible matches_claim: The image does not provide enough information to confirm or deny the authenticity of the discoloration on the back of U.S. President Donald Trump's right hand. The image only shows the hands clasped together.",
+  "tokens": 1644
+ },
+ {
+  "id": "snopes25-0591",
+  "description": {
+   "content": "The image shows a man in a formal black suit standing indoors, possibly in a hallway or lobby. There are other individuals in the background, also dressed formally, suggesting a professional or official setting. The environment appears to be well-lit and has ornate details, indicating a formal or governmental building.",
+   "people": [
+    "Elon Musk"
+   ],
+   "visible_text": "",
+   "image_type": "photo",
+   "era_clues": "The clothing style suggests a modern era, but the exact year cannot be determined from the image alone. The image quality and color suggest it was taken recently.",
+   "manipulation_signs": "none visible",
+   "matches_claim": "The image does not show any text or content related to the claim about Elon Musk reposting a post on X in March 2025. The image only depicts a man in a formal setting, and there is no indication of the date or the content of the post."
+  },
+  "text": "content: The image shows a man in a formal black suit standing indoors, possibly in a hallway or lobby. There are other individuals in the background, also dressed formally, suggesting a professional or official setting. The environment appears to be well-lit and has ornate details, indicating a formal or governmental building. people: ['Elon Musk'] image_type: photo era_clues: The clothing style suggests a modern era, but the exact year cannot be determined from the image alone. The image quality and color suggest it was taken recently. manipulation_signs: none visible matches_claim: The image does not show any text or content related to the claim about Elon Musk reposting a post on X in March 2025. The image only depicts a man in a formal setting, and there is no indication of the date or the content of the post.",
+  "tokens": 1498
+ },
+ {
+  "id": "snopes25-0614",
+  "description": {
+   "content": "The image is a collage featuring two individuals, one speaking at a podium and the other looking to the side. There is also a circular inset showing a stylized Oscar statuette with a red 'X' over it.",
+   "people": [
+    "Robert De Niro",
+    "Elon Musk"
+   ],
+   "visible_text": "",
+   "image_type": "collage",
+   "era_clues": "The clothing suggests a modern setting, but the image quality and style suggest it might be a composite rather than a single photograph.",
+   "manipulation_signs": "There are signs of editing, such as the red 'X' over the Oscar statuette, indicating a deliberate alteration for dramatic effect.",
+   "matches_claim": "The image does not provide evidence of a lawsuit or the specific year mentioned in the claim. The Oscar statuette with a red 'X' could imply a symbolic removal, but the image itself does not confirm the claim."
+  },
+  "text": "content: The image is a collage featuring two individuals, one speaking at a podium and the other looking to the side. There is also a circular inset showing a stylized Oscar statuette with a red 'X' over it. people: ['Robert De Niro', 'Elon Musk'] image_type: collage era_clues: The clothing suggests a modern setting, but the image quality and style suggest it might be a composite rather than a single photograph. manipulation_signs: There are signs of editing, such as the red 'X' over the Oscar statuette, indicating a deliberate alteration for dramatic effect. matches_claim: The image does not provide evidence of a lawsuit or the specific year mentioned in the claim. The Oscar statuette with a red 'X' could imply a symbolic removal, but the image itself does not confirm the claim.",
+  "tokens": 1495
+ },
+ {
+  "id": "snopes25-0619",
+  "description": {
+   "content": "The image shows a man walking on a grassy area with several individuals operating film cameras on tripods behind him. The setting appears to be outdoors, possibly in a garden or yard, with a building in the background. The man is dressed in a dark suit and appears to be in mid-stride.",
+   "people": [
+    "Winston Churchill"
+   ],
+   "visible_text": "",
+   "image_type": "photo",
+   "era_clues": "The clothing style, presence of film cameras, and overall quality suggest the image is from the mid-20th century, likely during World War II.",
+   "manipulation_signs": "none visible",
+   "matches_claim": "The image shows a man in a suit, but there is no clear indication that he is wearing a 'siren-suit' as described in the claim. The setting suggests a formal visit, but the claim specifies the White House, which is not visible in the image."
+  },
+  "text": "content: The image shows a man walking on a grassy area with several individuals operating film cameras on tripods behind him. The setting appears to be outdoors, possibly in a garden or yard, with a building in the background. The man is dressed in a dark suit and appears to be in mid-stride. people: ['Winston Churchill'] image_type: photo era_clues: The clothing style, presence of film cameras, and overall quality suggest the image is from the mid-20th century, likely during World War II. manipulation_signs: none visible matches_claim: The image shows a man in a suit, but there is no clear indication that he is wearing a 'siren-suit' as described in the claim. The setting suggests a formal visit, but the claim specifies the White House, which is not visible in the image.",
+  "tokens": 1480
+ },
+ {
+  "id": "snopes25-0650",
+  "description": {
+   "content": "The image shows a person wearing a black suit, a 'Make America Great Again' cap, and sunglasses. The background includes a blurred image of another person's face and part of an American flag. The person appears to be in a formal setting, possibly a political rally or event.",
+   "people": [
+    "Elon Musk",
+    []
+   ],
+   "visible_text": "Make America Great Again",
+   "image_type": "photo",
+   "era_clues": "The clothing style suggests a modern era, but the specific details are not clear enough to pinpoint a particular time period.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does not show any text or context related to the 'Parasite Class' meme mentioned in the claim. It only shows a person wearing a 'Make America Great Again' cap."
+  },
+  "text": "content: The image shows a person wearing a black suit, a 'Make America Great Again' cap, and sunglasses. The background includes a blurred image of another person's face and part of an American flag. The person appears to be in a formal setting, possibly a political rally or event. people: ['Elon Musk', []] visible_text: Make America Great Again image_type: photo era_clues: The clothing style suggests a modern era, but the specific details are not clear enough to pinpoint a particular time period. manipulation_signs: None visible matches_claim: The image does not show any text or context related to the 'Parasite Class' meme mentioned in the claim. It only shows a person wearing a 'Make America Great Again' cap.",
+  "tokens": 1667
+ },
+ {
+  "id": "snopes25-0654",
+  "description": {
+   "content": "The image shows two individuals dressed in formal attire at what appears to be a high-profile event. The background features a decorative light display, suggesting a gala or similar occasion. There are other people in the background, also dressed formally, indicating a social gathering.",
+   "people": [
+    "Elon Musk",
+    "Ghislaine Maxwell"
+   ],
+   "visible_text": "EXIT",
+   "image_type": "photo",
+   "era_clues": "The clothing style suggests a modern era, likely within the last decade. The lighting and clarity indicate a professional photograph, possibly taken by a paparazzi or event photographer.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image shows two individuals who appear to be associated with the mentioned names, but the claim cannot be verified as true without additional context."
+  },
+  "text": "content: The image shows two individuals dressed in formal attire at what appears to be a high-profile event. The background features a decorative light display, suggesting a gala or similar occasion. There are other people in the background, also dressed formally, indicating a social gathering. people: ['Elon Musk', 'Ghislaine Maxwell'] visible_text: EXIT image_type: photo era_clues: The clothing style suggests a modern era, likely within the last decade. The lighting and clarity indicate a professional photograph, possibly taken by a paparazzi or event photographer. manipulation_signs: None visible matches_claim: The image shows two individuals who appear to be associated with the mentioned names, but the claim cannot be verified as true without additional context.",
+  "tokens": 1440
+ },
+ {
+  "id": "snopes25-0677",
+  "description": {
+   "content": "The image shows a large American flag hanging from the side of a rocky cliff, likely El Capitan in Yosemite National Park. The flag appears to be attached to the rock face, and there are a few individuals visible on top of the cliff. The scene is set against a clear blue sky.",
+   "people": [],
+   "visible_text": "",
+   "image_type": "photo",
+   "era_clues": "Clothing and equipment suggest modern times, but the image quality and clarity do not provide specific clues about the exact era.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image shows a U.S. flag, but it is not described as 'distress' nor is it mentioned that it is hung upside down. There is no indication of employees or a specific location like El Capitan in Yosemite National Park."
+  },
+  "text": "content: The image shows a large American flag hanging from the side of a rocky cliff, likely El Capitan in Yosemite National Park. The flag appears to be attached to the rock face, and there are a few individuals visible on top of the cliff. The scene is set against a clear blue sky. image_type: photo era_clues: Clothing and equipment suggest modern times, but the image quality and clarity do not provide specific clues about the exact era. manipulation_signs: None visible matches_claim: The image shows a U.S. flag, but it is not described as 'distress' nor is it mentioned that it is hung upside down. There is no indication of employees or a specific location like El Capitan in Yosemite National Park.",
+  "tokens": 1459
+ },
+ {
+  "id": "snopes25-0678",
+  "description": {
+   "content": "The image shows a person holding a large tadpole next to a Coca-Cola can for scale. The person is outdoors, sitting on a glass surface, and wearing a striped shirt. The tadpole appears significantly larger than the can and the person's hand.",
+   "people": [],
+   "visible_text": "Coca-Cola",
+   "image_type": "photo",
+   "era_clues": "Clothing style suggests modern times, but the image quality and lighting do not provide specific clues about the exact era.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image shows a large tadpole that is indeed larger than a soda can and a human hand, matching the claim. However, the claim does not specify the exact size of the tadpole in relation to the can and hand, so the exact size cannot be confirmed from the image alone."
+  },
+  "text": "content: The image shows a person holding a large tadpole next to a Coca-Cola can for scale. The person is outdoors, sitting on a glass surface, and wearing a striped shirt. The tadpole appears significantly larger than the can and the person's hand. visible_text: Coca-Cola image_type: photo era_clues: Clothing style suggests modern times, but the image quality and lighting do not provide specific clues about the exact era. manipulation_signs: None visible matches_claim: The image shows a large tadpole that is indeed larger than a soda can and a human hand, matching the claim. However, the claim does not specify the exact size of the tadpole in relation to the can and hand, so the exact size cannot be confirmed from the image alone.",
+  "tokens": 1796
+ },
+ {
+  "id": "snopes25-0694",
+  "description": {
+   "content": "The image features a close-up of a person wearing a 'Make America Great Again' cap against a background filled with orange, circular shapes resembling parasites under a microscope.",
+   "people": [
+    "Elon Musk"
+   ],
+   "visible_text": "MAKE AMERICA GREAT AGAIN",
+   "image_type": "collage",
+   "era_clues": "The image appears to be a modern digital creation, as indicated by the style of the cap and the background design.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does not show any text or context related to the 'Parasite Class' meme or any mention of Elon Musk reposting content. The image is a stylized representation with no direct correlation to the claim."
+  },
+  "text": "content: The image features a close-up of a person wearing a 'Make America Great Again' cap against a background filled with orange, circular shapes resembling parasites under a microscope. people: ['Elon Musk'] visible_text: MAKE AMERICA GREAT AGAIN image_type: collage era_clues: The image appears to be a modern digital creation, as indicated by the style of the cap and the background design. manipulation_signs: None visible matches_claim: The image does not show any text or context related to the 'Parasite Class' meme or any mention of Elon Musk reposting content. The image is a stylized representation with no direct correlation to the claim.",
+  "tokens": 1433
+ },
+ {
+  "id": "snopes25-0699",
+  "description": {
+   "content": "The image shows a person leaning against a stone structure with intricate carvings. The individual is wearing a sleeveless top and appears to be posing for the photograph.",
+   "people": [
+    "Jill Biden"
+   ],
+   "visible_text": "H",
+   "image_type": "photo",
+   "era_clues": "The clothing style suggests a modern era, but the black-and-white format and the stone structure with carvings might indicate a historical setting or a stylized photograph.",
+   "manipulation_signs": "Warped hands or text, odd lighting, mismatched edges",
+   "matches_claim": "The image does not provide enough information to confirm the authenticity of the photograph showing Jill Biden as a young woman. The presence of 'H' on the stone could be a clue, but without more context, it's unclear if it relates to the claim."
+  },
+  "text": "content: The image shows a person leaning against a stone structure with intricate carvings. The individual is wearing a sleeveless top and appears to be posing for the photograph. people: ['Jill Biden'] visible_text: H image_type: photo era_clues: The clothing style suggests a modern era, but the black-and-white format and the stone structure with carvings might indicate a historical setting or a stylized photograph. manipulation_signs: Warped hands or text, odd lighting, mismatched edges matches_claim: The image does not provide enough information to confirm the authenticity of the photograph showing Jill Biden as a young woman. The presence of 'H' on the stone could be a clue, but without more context, it's unclear if it relates to the claim.",
+  "tokens": 1443
+ },
+ {
+  "id": "snopes25-0702",
+  "description": {
+   "content": "The image depicts a person wearing a crown and a suit with a red tie, set against a backdrop of a city skyline featuring prominent skyscrapers. The image has a red border and includes text at the top and bottom.",
+   "people": [
+    "Donald Trump"
+   ],
+   "visible_text": "TRUMP\nLONG LIVE THE KING",
+   "image_type": "illustration",
+   "era_clues": "The image appears to be digitally created rather than a photograph, as indicated by the stylized appearance and the use of a crown, which is not typically worn in real-life photographs.",
+   "manipulation_signs": "none visible",
+   "matches_claim": "The image shows a person wearing a crown and includes the text 'Long live the king,' but it is not clear from the image alone whether it is an official White House post."
+  },
+  "text": "content: The image depicts a person wearing a crown and a suit with a red tie, set against a backdrop of a city skyline featuring prominent skyscrapers. The image has a red border and includes text at the top and bottom. people: ['Donald Trump'] visible_text: TRUMP\nLONG LIVE THE KING image_type: illustration era_clues: The image appears to be digitally created rather than a photograph, as indicated by the stylized appearance and the use of a crown, which is not typically worn in real-life photographs. manipulation_signs: none visible matches_claim: The image shows a person wearing a crown and includes the text 'Long live the king,' but it is not clear from the image alone whether it is an official White House post.",
+  "tokens": 1448
+ },
+ {
+  "id": "snopes25-0709",
+  "description": {
+   "content": "The image shows two men, one of whom appears to be Louis Armstrong, drawing a trumpet design on the head of another man who seems to be a fan. The scene takes place outdoors, possibly at a public event, as there are other people in the background. The photograph has a vintage quality, suggesting it was taken in the mid-20th century.",
+   "people": [
+    "Louis Armstrong",
+    "a French punk"
+   ],
+   "visible_text": "International Times\nFebruary 16 at 1:21 AM\nLouis Armstrong autographs the head of a French punk, 1961.",
+   "image_type": "screenshot of a social media post",
+   "era_clues": "Clothing style and the overall tone suggest the photo was taken in the 1960s. The black-and-white format and grainy texture also support this era clue.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does show Louis Armstrong drawing a trumpet on a fan's head, but it does not specify that the fan is a 'French punk' or that the photo has been circulating for years."
+  },
+  "text": "content: The image shows two men, one of whom appears to be Louis Armstrong, drawing a trumpet design on the head of another man who seems to be a fan. The scene takes place outdoors, possibly at a public event, as there are other people in the background. The photograph has a vintage quality, suggesting it was taken in the mid-20th century. people: ['Louis Armstrong', 'a French punk'] visible_text: International Times\nFebruary 16 at 1:21 AM\nLouis Armstrong autographs the head of a French punk, 1961. image_type: screenshot of a social media post era_clues: Clothing style and the overall tone suggest the photo was taken in the 1960s. The black-and-white format and grainy texture also support this era clue. manipulation_signs: None visible matches_claim: The image does show Louis Armstrong drawing a trumpet on a fan's head, but it does not specify that the fan is a 'French punk' or that the photo has been circulating for years.",
+  "tokens": 1515
+ },
+ {
+  "id": "snopes25-0720",
+  "description": {
+   "content": "The image shows a person wearing a tank top, leaning against a stone structure with intricate carvings. The background features a textured stone wall with some engravings.",
+   "people": [
+    "Jill Biden"
+   ],
+   "visible_text": "H",
+   "image_type": "photo",
+   "era_clues": "The image appears to be in black and white, suggesting it might be from an earlier era. The clothing style and the quality of the image also support this.",
+   "manipulation_signs": "Warped hands or text, odd lighting, mismatched edges",
+   "matches_claim": "The image does not provide enough information to confirm the authenticity of the photograph showing Jill Biden as a young woman. The visible text 'H' could be part of a larger word or name that is not fully shown."
+  },
+  "text": "content: The image shows a person wearing a tank top, leaning against a stone structure with intricate carvings. The background features a textured stone wall with some engravings. people: ['Jill Biden'] visible_text: H image_type: photo era_clues: The image appears to be in black and white, suggesting it might be from an earlier era. The clothing style and the quality of the image also support this. manipulation_signs: Warped hands or text, odd lighting, mismatched edges matches_claim: The image does not provide enough information to confirm the authenticity of the photograph showing Jill Biden as a young woman. The visible text 'H' could be part of a larger word or name that is not fully shown.",
+  "tokens": 1435
+ },
+ {
+  "id": "snopes25-0721",
+  "description": {
+   "content": "The image depicts a formal meeting in a room with ornate decor, including portraits on the walls and flags. Several individuals in suits are seated around a coffee table, engaged in conversation. The room appears to be part of a government building, likely the White House, given the style of the furniture and the presence of official-looking items.",
+   "people": [
+    "Donald Trump",
+    "Narendra Modi"
+   ],
+   "visible_text": "",
+   "image_type": "photo",
+   "era_clues": "The clothing and setting suggest the image was taken in the modern era, possibly during the presidency of Donald Trump.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does not show a framed mug shot of U.S. President Donald Trump; instead, it captures a formal meeting scene. The claim is false."
+  },
+  "text": "content: The image depicts a formal meeting in a room with ornate decor, including portraits on the walls and flags. Several individuals in suits are seated around a coffee table, engaged in conversation. The room appears to be part of a government building, likely the White House, given the style of the furniture and the presence of official-looking items. people: ['Donald Trump', 'Narendra Modi'] image_type: photo era_clues: The clothing and setting suggest the image was taken in the modern era, possibly during the presidency of Donald Trump. manipulation_signs: None visible matches_claim: The image does not show a framed mug shot of U.S. President Donald Trump; instead, it captures a formal meeting scene. The claim is false.",
+  "tokens": 1448
+ },
+ {
+  "id": "snopes25-0747",
+  "description": {
+   "content": "The image shows a person sitting in a wheelchair on a sidewalk, holding a sign that reads 'BLACK LIVES MATTER.' The individual is wearing a cap, a t-shirt, and jeans, and has a laptop on their lap. There is another sign held by someone standing behind them that says, 'I'M SORRY I'M LATE, I HAD A LOT TO LEARN.' The background includes trees, a bench, and some utility poles.",
+   "people": [],
+   "visible_text": "BLACK LIVES MATTER\nI'M SORRY I'M LATE, I HAD A LOT TO LEARN",
+   "image_type": "photo",
+   "era_clues": "Clothing style suggests a contemporary setting, likely recent years. The image quality and colors appear natural, indicating no obvious signs of being from a specific era.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image shows a person holding a 'BLACK LIVES MATTER' sign, which aligns with the claim. However, the claim specifies a 'white demonstrator,' but the person's race cannot be determined from the image alone. The date 'June 2020' and location 'Bethel, Ohio' are not visible in the image."
+  },
+  "text": "content: The image shows a person sitting in a wheelchair on a sidewalk, holding a sign that reads 'BLACK LIVES MATTER.' The individual is wearing a cap, a t-shirt, and jeans, and has a laptop on their lap. There is another sign held by someone standing behind them that says, 'I'M SORRY I'M LATE, I HAD A LOT TO LEARN.' The background includes trees, a bench, and some utility poles. visible_text: BLACK LIVES MATTER\nI'M SORRY I'M LATE, I HAD A LOT TO LEARN image_type: photo era_clues: Clothing style suggests a contemporary setting, likely recent years. The image quality and colors appear natural, indicating no obvious signs of being from a specific era. manipulation_signs: None visible matches_claim: The image shows a person holding a 'BLACK LIVES MATTER' sign, which aligns with the claim. However, the claim specifies a 'white demonstrator,' but the person's race cannot be determined from the image alone. The date 'June 2020' and location 'Bethel, Ohio' are not visible in the image.",
+  "tokens": 1566
+ },
+ {
+  "id": "snopes25-0765",
+  "description": {
+   "content": "The image shows a close-up view of a laptop keyboard with a magnifying glass hovering over a Facebook logo. The logo is prominently displayed in white text on a blue background.",
+   "people": [],
+   "visible_text": "facebook",
+   "image_type": "photo",
+   "era_clues": "The image quality suggests it is a recent photo, likely taken in the past few years, given the clarity and style of the laptop and keyboard.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does not show any photos or videos, nor does it display any text related to greetings or religious messages. It also does not provide any evidence of hacking or phishing activities. Therefore, the image does not match the claim."
+  },
+  "text": "content: The image shows a close-up view of a laptop keyboard with a magnifying glass hovering over a Facebook logo. The logo is prominently displayed in white text on a blue background. visible_text: facebook image_type: photo era_clues: The image quality suggests it is a recent photo, likely taken in the past few years, given the clarity and style of the laptop and keyboard. manipulation_signs: None visible matches_claim: The image does not show any photos or videos, nor does it display any text related to greetings or religious messages. It also does not provide any evidence of hacking or phishing activities. Therefore, the image does not match the claim.",
+  "tokens": 1471
+ },
+ {
+  "id": "snopes25-0784",
+  "description": {
+   "content": "The image shows two individuals standing side by side on a red carpet. The person on the left is wearing a sports jersey with the number '15' and jeans, while the person on the right is dressed in a white crop top, camouflage pants, and a striped tie. There are blurred figures in the background suggesting a public event.",
+   "people": [
+    "Avril Lavigne",
+    "Steven Anthony Lawrence"
+   ],
+   "visible_text": "15",
+   "image_type": "photo",
+   "era_clues": "The clothing style suggests the photo was taken in the early 2000s. The quality and color saturation indicate it might be a print or a scanned image rather than a high-resolution digital capture.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does not provide evidence that it was found on Osama bin Laden's hard drive. It only shows two individuals at a public event."
+  },
+  "text": "content: The image shows two individuals standing side by side on a red carpet. The person on the left is wearing a sports jersey with the number '15' and jeans, while the person on the right is dressed in a white crop top, camouflage pants, and a striped tie. There are blurred figures in the background suggesting a public event. people: ['Avril Lavigne', 'Steven Anthony Lawrence'] visible_text: 15 image_type: photo era_clues: The clothing style suggests the photo was taken in the early 2000s. The quality and color saturation indicate it might be a print or a scanned image rather than a high-resolution digital capture. manipulation_signs: None visible matches_claim: The image does not provide evidence that it was found on Osama bin Laden's hard drive. It only shows two individuals at a public event.",
+  "tokens": 1468
+ },
+ {
+  "id": "snopes25-0793",
+  "description": {
+   "content": "The image shows a newspaper clipping with several headshots of men and their responses to a question posed by Herman Murlin. The question reads, 'If a Woman Needs It, Should She Be Spanked?'",
+   "people": [
+    "Herman Murlin",
+    "Frank Desiderio",
+    "Miguel Matos",
+    "Teddy Gallet",
+    "William Davis"
+   ],
+   "visible_text": "[Today's question by Herman Murlin, 125 Broad St., New York 4, N.Y.]\nMIGUEL MATOS, Brooklyn, counterman: \"Why not? If they don't know how to behave by the time they're adults, they should be treated like children and spanked. That ought to make them grow up in a hurry. If it doesn't at first, they'll soon get the idea.\" \nFRANK DESIDERIO, Brooklyn, barber: \"Yes, when they deserve it. As a barber, I've got a lot of faith in the hairbrush. I think there are certain cases when it is advisable. When it is, there's no reason why you shouldn't go right ahead and do it. I can't knock the idea. In my business, a man sets a lot of store by the results he can get with a hairbrush properly applied.\" \nTEDDY GALLEL, Brooklyn, parking lot attendant: \"You bet. It teaches them who's boss. A lot of women tend to forget this is a man's world and a lot of men who stepped down as boss of a family wish they hadn't. Spanking might help get back some of the respect they lost.\" \nWILLIAM DAVIS, Brooklyn, toy factory owner: \"Yes. Most of them have it coming to them anyway. If they don't, it will remind them how well off they are. I subscribe to the theory that an ounce of prevention is worth a pound of cure.\" \nWHAT QUESTION is buzzing around your mind? Send it to 'You Said Hi!', New York Mirror, 235 E. 45th St., New York 17, N.Y. For each query used The Mirror will pay $10.",
+   "image_type": "newspaper clipping",
+   "era_clues": "Clothing styles suggest the image is from the mid-20th century, likely the 1950s. The quality and style of the photograph indicate it is a printed newspaper clipping.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does show a newspaper clipping with a question about spanking women, but it does not specify the publication name or location as 'New York Daily Mirror'. The era of the image is consistent with the 1950s based on the clothing and image quality."
+  },
+  "text": "content: The image shows a newspaper clipping with several headshots of men and their responses to a question posed by Herman Murlin. The question reads, 'If a Woman Needs It, Should She Be Spanked?' people: ['Herman Murlin', 'Frank Desiderio', 'Miguel Matos', 'Teddy Gallet', 'William Davis'] visible_text: [Today's question by Herman Murlin, 125 Broad St., New York 4, N.Y.]\nMIGUEL MATOS, Brooklyn, counterman: \"Why not? If they don't know how to behave by the time they're adults, they should be treated like children and spanked. That ought to make them grow up in a hurry. If it doesn't at first, they'll soon get the idea.\" \nFRANK DESIDERIO, Brooklyn, barber: \"Yes, when they deserve it. As a barber, I've got a lot of faith in the hairbrush. I think there are certain cases when it is advisable. When it is, there's no reason why you shouldn't go right ahead and do it. I can't knock the idea. In my business, a man sets a lot of store by the results he can get with a hairbrush properly applied.\" \nTEDDY GALLEL, Brooklyn, parking lot attendant: \"You bet. It teaches them who's boss. A lot of women tend to forget this is a man's world and a lot of men who stepped down as boss of a family wish they hadn't. Spanking might help get back some of the respect they lost.\" \nWILLIAM DAVIS, Brooklyn, toy factory owner: \"Yes. Most of them have it coming to them anyway. If they don't, it will remind them how well off they are. I subscribe to the theory that an ounce of prevention is worth a pound of cure.\" \nWHAT QUESTION is buzzing around your mind? Send it to 'You Said Hi!', New York Mirror, 235 E. 45th St., New York 17, N.Y. For each query used The Mirror will pay $10. image_type: newspaper clipping era_clues: Clothing styles suggest the image is from the mid-20th century, likely the 1950s. The quality and style of the photograph indicate it is a printed newspaper clipping. manipulation_signs: None visible matches_claim: The image does show a newspaper clipping with a question about spanking women, but it does not specify the publication name or location as 'New York Daily Mirror'. The era of the image is consistent with the 1950s based on the clothing and image quality.",
+  "tokens": 1872
+ },
+ {
+  "id": "snopes25-0799",
+  "description": {
+   "content": "The image shows a ginger and white cat standing in front of a green door. The cat appears to be looking directly at the camera with its tail slightly raised.",
+   "people": [],
+   "visible_text": "",
+   "image_type": "photo",
+   "era_clues": "The image quality suggests it was taken recently, as there are no signs of old-fashioned photography techniques or clothing styles.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does not provide any information about studies on the learning abilities of cats compared to human babies. It only shows a cat, which is unrelated to the claim."
+  },
+  "text": "content: The image shows a ginger and white cat standing in front of a green door. The cat appears to be looking directly at the camera with its tail slightly raised. image_type: photo era_clues: The image quality suggests it was taken recently, as there are no signs of old-fashioned photography techniques or clothing styles. manipulation_signs: None visible matches_claim: The image does not provide any information about studies on the learning abilities of cats compared to human babies. It only shows a cat, which is unrelated to the claim.",
+  "tokens": 1614
+ },
+ {
+  "id": "snopes25-0819",
+  "description": {
+   "content": "The image shows two individuals seated at a table in a restaurant setting. There are various items on the table including cups, bottles, and a plate with food. The background features large windows and other diners. The image appears to be a candid moment captured during a meal.",
+   "people": [
+    "Elon Musk",
+    "Jeff Bezos"
+   ],
+   "visible_text": "",
+   "image_type": "photo",
+   "era_clues": "The clothing style suggests a modern era, but the exact time cannot be determined from the image alone. The quality and color suggest it could be from the late 20th century to early 21st century.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image shows two individuals seated together, which aligns with the claim. However, the authenticity of their identities cannot be confirmed based solely on the image."
+  },
+  "text": "content: The image shows two individuals seated at a table in a restaurant setting. There are various items on the table including cups, bottles, and a plate with food. The background features large windows and other diners. The image appears to be a candid moment captured during a meal. people: ['Elon Musk', 'Jeff Bezos'] image_type: photo era_clues: The clothing style suggests a modern era, but the exact time cannot be determined from the image alone. The quality and color suggest it could be from the late 20th century to early 21st century. manipulation_signs: None visible matches_claim: The image shows two individuals seated together, which aligns with the claim. However, the authenticity of their identities cannot be confirmed based solely on the image.",
+  "tokens": 1448
+ },
+ {
+  "id": "snopes25-0840",
+  "description": {
+   "content": {
+    "people": [],
+    "objects": [
+     "a large squid",
+     "a person wearing a wetsuit"
+    ],
+    "place": "a beach",
+    "action": "the person appears to be posing next to the squid"
+   },
+   "people": [],
+   "visible_text": "",
+   "image_type": "photo",
+   "era_clues": "The image quality suggests it could be recent, but there are no clear indicators of the exact time period.",
+   "manipulation_signs": "none visible",
+   "matches_claim": "The image shows a person in a wetsuit next to a large squid, which aligns with the claim. However, the authenticity cannot be confirmed without further verification."
+  },
+  "text": "content: {'people': [], 'objects': ['a large squid', 'a person wearing a wetsuit'], 'place': 'a beach', 'action': 'the person appears to be posing next to the squid'} image_type: photo era_clues: The image quality suggests it could be recent, but there are no clear indicators of the exact time period. manipulation_signs: none visible matches_claim: The image shows a person in a wetsuit next to a large squid, which aligns with the claim. However, the authenticity cannot be confirmed without further verification.",
+  "tokens": 1417
+ },
+ {
+  "id": "snopes25-0850",
+  "description": {
+   "content": "The image depicts a vintage print advertisement for Chase & Sanborn coffee. It features a man sitting on a chair with a woman bent over in front of him, seemingly in a playful or suggestive pose. The ad includes text promoting the freshness of the coffee and instructions on how to test it.",
+   "people": [],
+   "visible_text": "If your husband ever finds out\nyou're not \"store-testing\" for fresher coffee...\n...if he discovers you're still taking chances on getting flat, stale coffee\n...wee be unto you!\nFor today there's a sure and certain way to test for freshness before you buy\n\nHere's how easy it is to be sure of fresher coffee\nLook for the \"Dome Top\" on Chase & Sanborn. That firm, rounded top shows it's fresh from the oven.\nNo other can lets you test!\nSure as you pour a cup, they'll want more! For\nthey know they're getting more of more expensive coffees . . . brought to you fresher. No wonder Chase & Sanborn pays a flavor dividend you won't find in any other coffee!\n\nChase & Sanborn\nPRESSURE PACKED",
+   "image_type": "illustration",
+   "era_clues": "The clothing style and the overall aesthetic suggest the image is from the mid-20th century, likely the 1950s or 1960s.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does show a man raising his hand as if to spank a woman, but the context appears staged for the advertisement rather than a real event."
+  },
+  "text": "content: The image depicts a vintage print advertisement for Chase & Sanborn coffee. It features a man sitting on a chair with a woman bent over in front of him, seemingly in a playful or suggestive pose. The ad includes text promoting the freshness of the coffee and instructions on how to test it. visible_text: If your husband ever finds out\nyou're not \"store-testing\" for fresher coffee...\n...if he discovers you're still taking chances on getting flat, stale coffee\n...wee be unto you!\nFor today there's a sure and certain way to test for freshness before you buy\n\nHere's how easy it is to be sure of fresher coffee\nLook for the \"Dome Top\" on Chase & Sanborn. That firm, rounded top shows it's fresh from the oven.\nNo other can lets you test!\nSure as you pour a cup, they'll want more! For\nthey know they're getting more of more expensive coffees . . . brought to you fresher. No wonder Chase & Sanborn pays a flavor dividend you won't find in any other coffee!\n\nChase & Sanborn\nPRESSURE PACKED image_type: illustration era_clues: The clothing style and the overall aesthetic suggest the image is from the mid-20th century, likely the 1950s or 1960s. manipulation_signs: None visible matches_claim: The image does show a man raising his hand as if to spank a woman, but the context appears staged for the advertisement rather than a real event.",
+  "tokens": 1634
+ },
+ {
+  "id": "snopes25-0858",
+  "description": {
+   "content": "The image shows three individuals standing together outdoors. The person in the foreground appears to be a young boy, smiling, while the two adults behind him are dressed in formal attire. The background suggests an urban setting with buildings and possibly a vehicle partially visible.",
+   "people": [
+    "[]"
+   ],
+   "visible_text": "",
+   "image_type": "photo",
+   "era_clues": "The clothing style and image quality suggest the photo was taken in the late 20th century. The black-and-white format and grainy texture indicate it may have been taken before the widespread use of digital photography.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does not provide enough information to confirm or deny the claim that it shows 'future French President Macron with his future wife' while they were teenagers. The image only shows three individuals, but their identities and relationships cannot be determined from the photo alone."
+  },
+  "text": "content: The image shows three individuals standing together outdoors. The person in the foreground appears to be a young boy, smiling, while the two adults behind him are dressed in formal attire. The background suggests an urban setting with buildings and possibly a vehicle partially visible. people: ['[]'] image_type: photo era_clues: The clothing style and image quality suggest the photo was taken in the late 20th century. The black-and-white format and grainy texture indicate it may have been taken before the widespread use of digital photography. manipulation_signs: None visible matches_claim: The image does not provide enough information to confirm or deny the claim that it shows 'future French President Macron with his future wife' while they were teenagers. The image only shows three individuals, but their identities and relationships cannot be determined from the photo alone.",
+  "tokens": 1467
+ },
+ {
+  "id": "snopes25-0859",
+  "description": {
+   "content": "The image shows a newspaper clipping with a headline questioning whether a woman should be spanked if she needs it. The article includes responses from three individuals, each providing their opinion on the matter.",
+   "people": [
+    "Herman Martin",
+    "Miguel Matos",
+    "Frank Desiderio",
+    "Teddy Gallei"
+   ],
+   "visible_text": "If a Woman Needs It, Should She Be Spanked? [Today's question by Herman Martin, 125 Broad St., New York 4, N.Y.] MIGUEL MATOS, Brooklyn, counterman: 'Why not? If they don't know how to behave by the time they're adults, they should be treated like children and spanked. That ought to make them grow up in a hurry. If it doesn't at first, they'll soon get the idea.' FRANK DESIDERIO, Brooklyn, barber: 'Yes, when they deserve it. As a barber, I've got a lot of faith in the hairbrush. I think there are certain cases when it is advisable. When it is, there's no reason why you shouldn't go right ahead and do it. I can't knock the idea. In my business, a man sets a lot of store by the results he can get with a hairbrush properly applied.' TEDDY GALLEI, Brooklyn, parking lot attendant: 'You bet. It teaches them who's boss. A lot of women tend to forget this is a man's world and a lot of men who stepped down as boss of a family wish they hadn't. Spanking might help get back some of the respect they lost.'",
+   "image_type": "photo",
+   "era_clues": "The clothing style and the quality of the photograph suggest it is from the mid-20th century, likely the 1950s.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does show a newspaper clipping with a question about spanking women, but it does not confirm the authenticity of the source or the specific publication mentioned in the claim."
+  },
+  "text": "content: The image shows a newspaper clipping with a headline questioning whether a woman should be spanked if she needs it. The article includes responses from three individuals, each providing their opinion on the matter. people: ['Herman Martin', 'Miguel Matos', 'Frank Desiderio', 'Teddy Gallei'] visible_text: If a Woman Needs It, Should She Be Spanked? [Today's question by Herman Martin, 125 Broad St., New York 4, N.Y.] MIGUEL MATOS, Brooklyn, counterman: 'Why not? If they don't know how to behave by the time they're adults, they should be treated like children and spanked. That ought to make them grow up in a hurry. If it doesn't at first, they'll soon get the idea.' FRANK DESIDERIO, Brooklyn, barber: 'Yes, when they deserve it. As a barber, I've got a lot of faith in the hairbrush. I think there are certain cases when it is advisable. When it is, there's no reason why you shouldn't go right ahead and do it. I can't knock the idea. In my business, a man sets a lot of store by the results he can get with a hairbrush properly applied.' TEDDY GALLEI, Brooklyn, parking lot attendant: 'You bet. It teaches them who's boss. A lot of women tend to forget this is a man's world and a lot of men who stepped down as boss of a family wish they hadn't. Spanking might help get back some of the respect they lost.' image_type: photo era_clues: The clothing style and the quality of the photograph suggest it is from the mid-20th century, likely the 1950s. manipulation_signs: None visible matches_claim: The image does show a newspaper clipping with a question about spanking women, but it does not confirm the authenticity of the source or the specific publication mentioned in the claim.",
+  "tokens": 1720
+ },
+ {
+  "id": "snopes25-0870",
+  "description": {
+   "content": "The image shows a bright baby-blue, retro Volkswagen van superimposed over a background depicting a burned-out area with debris and damaged structures, likely from a wildfire. The van appears to be in good condition, contrasting sharply with the destruction around it.",
+   "people": [],
+   "visible_text": "",
+   "image_type": "collage",
+   "era_clues": "The image quality suggests a recent photograph, but the superimposed van and the burned background suggest a digitally manipulated scene. The van's design indicates a vintage style, possibly from the mid-20th century.",
+   "manipulation_signs": "The van is clearly superimposed onto the background, indicating digital manipulation. The edges of the van do not align naturally with the surrounding environment, suggesting editing.",
+   "matches_claim": "The image does not authentically show a photo from 2025; rather, it is a digitally manipulated scene combining a real photograph of a burned area with a superimposed image of a van. The claim about the van surviving the wildfire unscathed is not supported by the image."
+  },
+  "text": "content: The image shows a bright baby-blue, retro Volkswagen van superimposed over a background depicting a burned-out area with debris and damaged structures, likely from a wildfire. The van appears to be in good condition, contrasting sharply with the destruction around it. image_type: collage era_clues: The image quality suggests a recent photograph, but the superimposed van and the burned background suggest a digitally manipulated scene. The van's design indicates a vintage style, possibly from the mid-20th century. manipulation_signs: The van is clearly superimposed onto the background, indicating digital manipulation. The edges of the van do not align naturally with the surrounding environment, suggesting editing. matches_claim: The image does not authentically show a photo from 2025; rather, it is a digitally manipulated scene combining a real photograph of a burned area with a superimposed image of a van. The claim about the van surviving the wildfire unscathed is not supported by the image.",
+  "tokens": 1433
+ },
+ {
+  "id": "snopes25-0889",
+  "description": {
+   "content": "The image shows a group of people standing in a formal setting, likely a state funeral, with military personnel in uniform at the front. The individuals appear to be paying respects, with some placing their hands over their hearts. The setting includes ornate architectural details, suggesting a significant and solemn occasion.",
+   "people": [
+    "Donald Trump",
+    "Barack Obama",
+    "Bill Clinton",
+    "Hillary Clinton",
+    "Joe Biden",
+    "Kamala Harris",
+    "Mike Pence",
+    "Al Gore",
+    "Laura Bush",
+    "Michelle Obama",
+    "Melania Trump",
+    "Patti Davis",
+    "John McCain"
+   ],
+   "visible_text": "",
+   "image_type": "photo",
+   "era_clues": "The clothing style and the presence of military uniforms suggest the image is from a recent era, possibly the early 21st century.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does not provide enough detail to confirm or deny the claim about Donald Trump's actions during the funeral. It shows a group of people in a formal setting, but the specific actions of each individual are not clearly discernible."
+  },
+  "text": "content: The image shows a group of people standing in a formal setting, likely a state funeral, with military personnel in uniform at the front. The individuals appear to be paying respects, with some placing their hands over their hearts. The setting includes ornate architectural details, suggesting a significant and solemn occasion. people: ['Donald Trump', 'Barack Obama', 'Bill Clinton', 'Hillary Clinton', 'Joe Biden', 'Kamala Harris', 'Mike Pence', 'Al Gore', 'Laura Bush', 'Michelle Obama', 'Melania Trump', 'Patti Davis', 'John McCain'] image_type: photo era_clues: The clothing style and the presence of military uniforms suggest the image is from a recent era, possibly the early 21st century. manipulation_signs: None visible matches_claim: The image does not provide enough detail to confirm or deny the claim about Donald Trump's actions during the funeral. It shows a group of people in a formal setting, but the specific actions of each individual are not clearly discernible.",
+  "tokens": 1509
+ },
+ {
+  "id": "snopes25-0902",
+  "description": {
+   "content": "The image shows a smartphone displaying the Facebook logo against a red background with a white exclamation mark in a speech bubble, suggesting a warning or alert.",
+   "people": [],
+   "visible_text": "f",
+   "image_type": "photo",
+   "era_clues": "The image quality suggests a modern setting, but no specific era clues are present.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does not show any text related to a legal notice or a specific TV show. It only displays the Facebook logo and a warning symbol."
+  },
+  "text": "content: The image shows a smartphone displaying the Facebook logo against a red background with a white exclamation mark in a speech bubble, suggesting a warning or alert. visible_text: f image_type: photo era_clues: The image quality suggests a modern setting, but no specific era clues are present. manipulation_signs: None visible matches_claim: The image does not show any text related to a legal notice or a specific TV show. It only displays the Facebook logo and a warning symbol.",
+  "tokens": 1404
+ },
+ {
+  "id": "snopes25-0911",
+  "description": {
+   "content": "The image shows a desert landscape with a series of large, rounded objects arranged in a line that curves across the sand. The objects appear to be rocks or possibly part of a larger structure. The sky is clear and blue, indicating a sunny day.",
+   "people": [],
+   "visible_text": "© AP Photo Thomas Hartwell",
+   "image_type": "photo",
+   "era_clues": "The image appears to be a modern photograph based on the clarity and style of the image. There are no visible clues about the time period from the clothing or vehicles present.",
+   "manipulation_signs": "None visible",
+   "matches_claim": "The image does not show a 37-million-year-old fossilized whale skeleton. It depicts a desert scene with a line of large objects, but there is no indication of the age or nature of these objects."
+  },
+  "text": "content: The image shows a desert landscape with a series of large, rounded objects arranged in a line that curves across the sand. The objects appear to be rocks or possibly part of a larger structure. The sky is clear and blue, indicating a sunny day. visible_text: © AP Photo Thomas Hartwell image_type: photo era_clues: The image appears to be a modern photograph based on the clarity and style of the image. There are no visible clues about the time period from the clothing or vehicles present. manipulation_signs: None visible matches_claim: The image does not show a 37-million-year-old fossilized whale skeleton. It depicts a desert scene with a line of large objects, but there is no indication of the age or nature of these objects.",
+  "tokens": 1455
+ }
+]

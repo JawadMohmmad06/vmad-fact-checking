@@ -30,6 +30,26 @@ It is compared with the public D2D/ED2D (Debate-to-Detect) implementation on all
 
 ![Risk–coverage curves](vmad/report_full/risk_coverage_448.png)
 
+## Multimodal pilot (image claims, 10 Dec 2026)
+
+A new **Look** step has Qwen2.5-VL-7B describe the image a claim refers to. The description is added as one extra evidence item, `[IMG]`.
+
+- **Data:** the 61 Snopes25 claims about a still image.
+- **Fair comparison:** both arms reuse the same archived web evidence, so the image is the only difference.
+- **Result:** no gain.
+  - Accuracy: 80.3% text only vs 78.7% with the image (p = 1.0).
+  - Confident errors rose from 4 to 9.
+  - The 7B vision model sometimes misses details, for example the smoke plume in a 9/11 satellite photo, and the judge trusts its description.
+- **Details:** [`vmad/multimodal/README.md`](vmad/multimodal/README.md).
+
+## Presentation
+
+[`presentation/`](presentation/) contains everything for the talk:
+- the slide deck, `V-MAD_Presentation.pptx` (16 slides, with speaker notes);
+- PNG figures: the pipeline diagram, risk–coverage curves and result charts;
+- CSV result tables;
+- the scripts that rebuild them: `make_charts.py` and `build_deck.js`.
+
 ## Where each paper result comes from
 
 | Paper item | Notebook section | Script / file |
@@ -107,6 +127,8 @@ vmad/
   full_run/               raw outputs of the full run and run logs
   report_full/            stats.json, extras.json, aurc_ci.json, risk–coverage figure
   runs/, report/          40-claim pilot outputs
+  multimodal/             image-claim pilot: get_images, describe_images (Qwen2.5-VL-7B), vmad_mm, compare, outputs
+presentation/             slide deck, figures (PNG), result tables (CSV) and the scripts that build them
 SUMMARY.md                project summary and checklist
 ```
 

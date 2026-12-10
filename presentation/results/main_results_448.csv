@@ -1,0 +1,4 @@
+system,coverage_%,accuracy_%,acc_CI_low,acc_CI_high,macro_F1,confident_errors,tokens_per_claim,llm_calls_per_claim
+D2D/ED2D implementation,100,55.6,51.1,60.3,54.7,198 (+1 failed),95652,30
+V-MAD forced,100,83.0,79.5,86.6,82.8,76,5029,5
+V-MAD with abstention,69.6,91.7 on answered,,,,26,5029,5

@@ -1,0 +1,551 @@
+[
+ {
+  "id": "snopes25-0037",
+  "claim": "A satellite image from June 2025 shows truck activity at Iran's Fordo nuclear facility before U.S. strikes.",
+  "date": "2025-06-23",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/iran-us-strikes-satellite-image-trucks/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/06/maxar_image_of_fordo.jpg",
+  "image": "images/snopes25-0037.jpg"
+ },
+ {
+  "id": "snopes25-0058",
+  "claim": "U.S. Rep. Marjorie Taylor Greene, R-Ga., posted a photo showing her aiming a rifle soon after news broke of the shootings involving Minnesota Democratic Party lawmakers in June 2025.",
+  "date": "2025-06-19",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/rifle-photo-marjorie-taylor-greene-minnesota-lawmaker-shootings/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/06/greene_rifle_washington_army.jpg",
+  "image": "images/snopes25-0058.jpg"
+ },
+ {
+  "id": "snopes25-0116",
+  "claim": "Two photos authentically show soldiers deployed to the Los Angeles protests in June 2025 sleeping on the floor.",
+  "date": "2025-06-10",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/la-protests-soldiers-sleeping-on-floor/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/06/gavin_newsom_donald_trump_la_soldiers.png",
+  "image": "images/snopes25-0116.jpg"
+ },
+ {
+  "id": "snopes25-0123",
+  "claim": "Video and photos captured in June 2025 authentically showed U.S. President Donald Trump stumbling while walking up the steps to board Air Force One.",
+  "date": "2025-06-09",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/trump-falling-on-stairs-air-force-one/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/06/trump_stumble_afp_1.jpg",
+  "image": "images/snopes25-0123.jpg"
+ },
+ {
+  "id": "snopes25-0140",
+  "claim": "An image authentically depicts a young Diana Spencer during her time as a nanny before she became Princess of Wales.",
+  "date": "2025-06-06",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/photo-nanny-princess-diana/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/06/princess_diana.jpg",
+  "image": "images/snopes25-0140.jpg"
+ },
+ {
+  "id": "snopes25-0147",
+  "claim": "A photo authentically depicts Donald Trump and financier Jeffrey Epstein together in 1997.",
+  "date": "2025-06-05",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/trump-epstein-photo-musk/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/06/trump_musk_post_repackage.png",
+  "image": "images/snopes25-0147.jpg"
+ },
+ {
+  "id": "snopes25-0157",
+  "claim": "A meme shared online for years correctly states that \u201ce.g.\u201d stands for \u201cexample given\u201d and \u201ci.e.\u201d means \u201cin essence.\u201d",
+  "date": "2025-06-05",
+  "gold": "FAKE",
+  "url": "https://www.snopes.com/fact-check/meaning-ie-eg/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/06/ie_and_eg.jpg",
+  "image": "images/snopes25-0157.jpg"
+ },
+ {
+  "id": "snopes25-0216",
+  "claim": "A screenshot shared online in late May 2025 authentically showed a Truth Social post by U.S. President Donald Trump wishing a happy Memorial Day to \"the scum that spent the last four years trying to destroy our country.\"",
+  "date": "2025-05-27",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/trump-memorial-day-message/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/05/trump_memorial_day_truth_social.png",
+  "image": "images/snopes25-0216.jpg"
+ },
+ {
+  "id": "snopes25-0249",
+  "claim": "A Google Translate screenshot correctly shows that the name of the pharmaceutical company AstraZeneca, when written as \u201cA stra ze neca,\u201d means \u201ca road to death\u201d in Latin.",
+  "date": "2025-05-20",
+  "gold": "FAKE",
+  "url": "https://www.snopes.com/fact-check/latin-astrazeneca-meaning/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/05/astrazeneca_latin.jpg",
+  "image": "images/snopes25-0249.jpg"
+ },
+ {
+  "id": "snopes25-0262",
+  "claim": "An image authentically captured a phoenix-shaped lava flow from Sicily's Mount Etna.",
+  "date": "2025-05-18",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/phoenix-photo-lava-sicily/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/05/etna_phoenix_featured_image.png",
+  "image": "images/snopes25-0262.jpg"
+ },
+ {
+  "id": "snopes25-0278",
+  "claim": "In 2020, photos of people inside their homes taken by Roomba robot vacuums appeared on social media.",
+  "date": "2025-05-15",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/photos-robot-roomba-vacuums/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/05/roomba_2020.png",
+  "image": "images/snopes25-0278.jpg"
+ },
+ {
+  "id": "snopes25-0340",
+  "claim": "In May 2025, U.S. President Donald Trump posted an artificial intelligence-generated image of himself as pope on Truth Social.",
+  "date": "2025-05-05",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/trump-pope-ai-image/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/05/trump_as_pope.jpg",
+  "image": "images/snopes25-0340.jpg"
+ },
+ {
+  "id": "snopes25-0350",
+  "claim": "An authentic photograph from the White House Easter event in April 2025 shows U.S. President Donald Trump displaying \u2014 to a group of children \u2014 a collectible card with a photograph of the assassination attempt targeting him in July 2024.",
+  "date": "2025-05-02",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/trump-trading-cards-easter/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/05/trump_kids_assassination_event.png",
+  "image": "images/snopes25-0350.jpg"
+ },
+ {
+  "id": "snopes25-0352",
+  "claim": "A photograph shared online authentically depicts the tombstone of twin sisters who died over 100 years apart.",
+  "date": "2025-05-02",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/photo-twin-sisters-gravestone/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/04/dodsworth.png",
+  "image": "images/snopes25-0352.jpg"
+ },
+ {
+  "id": "snopes25-0364",
+  "claim": "Photos prove U.S. President Donald Trump fell asleep while attending Pope Francis' funeral service on April 26, 2025.",
+  "date": "2025-04-29",
+  "gold": "FAKE",
+  "url": "https://www.snopes.com/fact-check/donald-trump-sleeping-pope-francis-funeral/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/04/donald_trump_and_melania_trump_at_pope_francis_funeral.jpg",
+  "image": "images/snopes25-0364.jpg"
+ },
+ {
+  "id": "snopes25-0371",
+  "claim": "A photograph authentically shows the skull of a mammoth discovered in a Michigan farm field in 2015.",
+  "date": "2025-04-29",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/michigan-picture-skull-mammoth/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/04/mammoth_skull_michigan.png",
+  "image": "images/snopes25-0371.jpg"
+ },
+ {
+  "id": "snopes25-0381",
+  "claim": "A photo authentically shows the founder of Dr. Bronner's Magic Soap, Emanuel Bronner.",
+  "date": "2025-04-28",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/photo-soap-bronner/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/04/bronner.png",
+  "image": "images/snopes25-0381.jpg"
+ },
+ {
+  "id": "snopes25-0393",
+  "claim": "A photo shared online authentically depicts a statue of a McDonald\u2019s Quarter Pounder with Cheese in South Dakota.",
+  "date": "2025-04-25",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/mcdonalds-quarter-pounder-statue/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/04/mcd.png",
+  "image": "images/snopes25-0393.jpg"
+ },
+ {
+  "id": "snopes25-0414",
+  "claim": "An authentic photograph from the White House Easter event in April 2025 shows U.S. President Donald Trump displaying \u2014 to a group of children \u2014 a collectible card with a photograph of the assassination attempt targeting him in July 2024.",
+  "date": "2025-04-22",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/trump-easter-assasination-card/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/04/trump_assassination.jpg",
+  "image": "images/snopes25-0414.jpg"
+ },
+ {
+  "id": "snopes25-0430",
+  "claim": "Images authentically show an advertisement for refurbished iPhones with the tagline, \"One for every member of your polycule.\"",
+  "date": "2025-04-18",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/ad-iphones-polycule/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/04/polycule_ad.png",
+  "image": "images/snopes25-0430.jpg"
+ },
+ {
+  "id": "snopes25-0452",
+  "claim": "A photograph genuinely shows a 2,700-year-old Assyrian deity statue that was discovered in Iraq in 1992, intentionally buried, and uncovered again in 2023.",
+  "date": "2025-04-13",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/statue-iraq-deity/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/04/assyrian_deity.png",
+  "image": "images/snopes25-0452.jpg"
+ },
+ {
+  "id": "snopes25-0470",
+  "claim": "An image accurately depicts the underwater foundation of Venice, Italy.",
+  "date": "2025-04-09",
+  "gold": "FAKE",
+  "url": "https://www.snopes.com/fact-check/ai-image-venice-underwater/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/04/venice_underwater.png",
+  "image": "images/snopes25-0470.jpg"
+ },
+ {
+  "id": "snopes25-0474",
+  "claim": "An image authentically shows a letter by a school principal in Sackets Harbor, New York, calling for the release of three students and their mother from U.S. Immigration and Customs Enforcement custody.",
+  "date": "2025-04-08",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/ice-students-school-principal/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/04/homan_graphic_we_out_here.png",
+  "image": "images/snopes25-0474.jpg"
+ },
+ {
+  "id": "snopes25-0480",
+  "claim": "A National Park Service web page on the Underground Railroad was temporarily edited to remove references to abolitionist and former slave Harriet Tubman, with the exception of an image of a stamp with her face on it, alongside Black and white abolitionists.",
+  "date": "2025-04-08",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/nps-harriet-tubman-underground-railroad/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/04/tubman.jpg",
+  "image": "images/snopes25-0480.jpg"
+ },
+ {
+  "id": "snopes25-0525",
+  "claim": "A photo authentically showed White House Press Secretary Karoline Leavitt wearing a T-shirt that reads: \u201cMake America Blonde Again.\u201d",
+  "date": "2025-03-28",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/leavitt-shirt-make-america-blonde-again/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/03/leavitt.png",
+  "image": "images/snopes25-0525.jpg"
+ },
+ {
+  "id": "snopes25-0531",
+  "claim": "Images authentically show a snowy owl with bright orange coloring.",
+  "date": "2025-03-27",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/reddish-orange-snowy-owl/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/03/rusty_the_owl.jpg",
+  "image": "images/snopes25-0531.jpg"
+ },
+ {
+  "id": "snopes25-0536",
+  "claim": "A photograph captured in 1975 genuinely shows a very winding Lombard Street in San Francisco.",
+  "date": "2025-03-26",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/photo-san-francisco-1975/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/03/lombard_street_in_1975.png",
+  "image": "images/snopes25-0536.jpg"
+ },
+ {
+  "id": "snopes25-0549",
+  "claim": "A photo shared online authentically shows a view of New York City from space shortly after the 9/11 terrorist attacks.",
+  "date": "2025-03-24",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/nyc-space-photo-911/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/03/aerawe.png",
+  "image": "images/snopes25-0549.jpg"
+ },
+ {
+  "id": "snopes25-0560",
+  "claim": "A picture authentically shows large red banners featuring U.S. President Donald Trump's face outside the John F. Kennedy Center for the Performing Arts in Washington.",
+  "date": "2025-03-21",
+  "gold": "FAKE",
+  "url": "https://www.snopes.com/fact-check/trump-banners-kennedy-center/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/03/kennedy_center_trump_fake.jpg",
+  "image": "images/snopes25-0560.jpg"
+ },
+ {
+  "id": "snopes25-0568",
+  "claim": "Photos genuinely show an all-white, possibly albino orca pictured off the coast of Hokkaido, Japan.",
+  "date": "2025-03-19",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/photos-japan-orca/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/03/white_killer_whale.jpeg",
+  "image": "images/snopes25-0568.jpg"
+ },
+ {
+  "id": "snopes25-0583",
+  "claim": "U.S. President Donald Trump's DOGE adviser, Elon Musk, reposted another user's post on X in March 2025, showing a screenshot reading, \"Stalin, Mao and Hitler didn\u2019t murder millions of people. Their public sector workers did.\"",
+  "date": "2025-03-17",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/musk-hitler-stalin-mao-repost/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/03/musk_stalin_repackage.png",
+  "image": "images/snopes25-0583.jpg"
+ },
+ {
+  "id": "snopes25-0585",
+  "claim": "A photo shared online authentically shows a view of New York City from space shortly after the 9/11 terrorist attacks.",
+  "date": "2025-03-17",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/nyc-space-911/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/03/911_from_space.png",
+  "image": "images/snopes25-0585.jpg"
+ },
+ {
+  "id": "snopes25-0586",
+  "claim": "Videos and still images shared to social media authentically showed Elephant Rock, a naturally formed geological feature located on an island in Iceland.",
+  "date": "2025-03-16",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/iceland-elephant-head-rock-formation/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/03/elephant_rock_in_iceland.jpg",
+  "image": "images/snopes25-0586.jpg"
+ },
+ {
+  "id": "snopes25-0589",
+  "claim": "A photograph authentically shows discoloration on the back of U.S. President Donald Trump's right hand.",
+  "date": "2025-03-15",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/trump-hand-bruise/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/03/trump_hands.jpg",
+  "image": "images/snopes25-0589.jpg"
+ },
+ {
+  "id": "snopes25-0591",
+  "claim": "U.S. President Donald Trump's adviser, Elon Musk, reposted another user's post on X in March 2025, showing a screenshot reading, \"Stalin, Mao and Hitler didn\u2019t murder millions of people. Their public sector workers did.\"",
+  "date": "2025-03-15",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/musk-hitler-mao-stalin-post/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/03/musk_walking_hallway_getty.jpg",
+  "image": "images/snopes25-0591.jpg"
+ },
+ {
+  "id": "snopes25-0614",
+  "claim": "Actor Robert De Niro sued tech billionaire Elon Musk for $100 million after Musk's remarks about him allegedly resulted in the Academy of Motion Picture Arts and Sciences banning and removing De Niro from all Oscar nominations in 2025.",
+  "date": "2025-03-10",
+  "gold": "FAKE",
+  "url": "https://www.snopes.com/fact-check/robert-de-niro-sues-elon-musk/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/03/de_niro_musk_statue.jpg",
+  "image": "images/snopes25-0614.jpg"
+ },
+ {
+  "id": "snopes25-0619",
+  "claim": "A photograph authentically depicts then-British Prime Minister Winston Churchill visiting the White House in the U.S. during World War II wearing a \u201csiren-suit.\u201d",
+  "date": "2025-03-10",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/churchill-siren-suit-white-house/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/03/churchill.png",
+  "image": "images/snopes25-0619.jpg"
+ },
+ {
+  "id": "snopes25-0650",
+  "claim": "Tech mogul Elon Musk reposted a meme on X that called those who benefit from U.S. federal programs the \"Parasite Class.\"",
+  "date": "2025-03-03",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/musk-parasite-class-meme/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/02/musk_parasite_class_quote.jpg",
+  "image": "images/snopes25-0650.jpg"
+ },
+ {
+  "id": "snopes25-0654",
+  "claim": "A picture authentically shows Tesla CEO Elon Musk and Jeffrey Epstein associate Ghislaine Maxwell photographed together.",
+  "date": "2025-03-02",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/musk-maxwell-party-photo/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/02/maxwell_purple_musk_black.jpg",
+  "image": "images/snopes25-0654.jpg"
+ },
+ {
+  "id": "snopes25-0677",
+  "claim": "A photograph accurately shows a U.S. \"distress\" flag hung upside down from the side of El Capitan in Yosemite National Park by a group of employees.",
+  "date": "2025-02-25",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/us-flag-upside-down-yosemite/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/02/yosemite_flag.png",
+  "image": "images/snopes25-0677.jpg"
+ },
+ {
+  "id": "snopes25-0678",
+  "claim": "A photograph shared online genuinely shows an exceptionally large tadpole roughly the size of a soda can or human hand.",
+  "date": "2025-02-25",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/tadpole-hand-photo/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/02/giant_bullfrog_tadpole.jpeg",
+  "image": "images/snopes25-0678.jpg"
+ },
+ {
+  "id": "snopes25-0694",
+  "claim": "Tech mogul Elon Musk reposted a meme on X that called those who benefit from U.S. federal programs the \"Parasite Class.\"",
+  "date": "2025-02-21",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/musk-parasite-class/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/02/elon_musk_parasite_class_quote.jpg",
+  "image": "images/snopes25-0694.jpg"
+ },
+ {
+  "id": "snopes25-0699",
+  "claim": "A photograph authentically shows former first lady Jill Biden as a young woman.",
+  "date": "2025-02-21",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/young-jill-biden-photo/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/02/jill_biden_young_pic.png",
+  "image": "images/snopes25-0699.jpg"
+ },
+ {
+  "id": "snopes25-0702",
+  "claim": "Official White House social media accounts posted an image of President Donald Trump wearing a crown with the caption \u201cLong live the king.\u201d",
+  "date": "2025-02-20",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/white-house-post-trump-as-king/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/02/king_trump.png",
+  "image": "images/snopes25-0702.jpg"
+ },
+ {
+  "id": "snopes25-0709",
+  "claim": "Two photos circulating on social media for years authentically showed jazz legend Louis Armstrong drawing a trumpet on a fan's head in France.",
+  "date": "2025-02-19",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/louis-armstrong-trumpet-doodling/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/02/armstrong_mohawk_repack_featured_image_1.png",
+  "image": "images/snopes25-0709.jpg"
+ },
+ {
+  "id": "snopes25-0720",
+  "claim": "A photograph authentically shows former first lady Jill Biden as a young woman.",
+  "date": "2025-02-16",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/jill-biden-young-photo/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/02/young_jill_biden.png",
+  "image": "images/snopes25-0720.jpg"
+ },
+ {
+  "id": "snopes25-0721",
+  "claim": "A photograph authentically shows a framed mug shot of U.S. President Donald Trump hanging on a wall in the White House.",
+  "date": "2025-02-15",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/trump-mug-shot-white-house/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/02/mug_shot_feature.png",
+  "image": "images/snopes25-0721.jpg"
+ },
+ {
+  "id": "snopes25-0747",
+  "claim": "A photograph authentically shows a white demonstrator for racial justice at a June 2020 Black Lives Matter protest in Bethel, Ohio, with a sign reading, \"I'm sorry I'm late. I had a lot to learn.\"",
+  "date": "2025-02-10",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/blm-protest-sign/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/02/blm_protest_sign.png",
+  "image": "images/snopes25-0747.jpg"
+ },
+ {
+  "id": "snopes25-0765",
+  "claim": "Facebook and WhatsApp users should delete any of their posted photo and video files displaying greetings of \"good morning\" and \"good evening,\" and also any religious messages, as hackers hid \"phishing code\" within such files to steal their personal data and banking information, already victimizing 500,000 people.",
+  "date": "2025-02-06",
+  "gold": "FAKE",
+  "url": "https://www.snopes.com/fact-check/facebook-good-morning-hoax/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/02/facebook_magnifying_glass_getty.jpg",
+  "image": "images/snopes25-0765.jpg"
+ },
+ {
+  "id": "snopes25-0784",
+  "claim": "A photograph of Avril Lavigne and Steven Anthony Lawrence posing together was found saved on Osama bin Laden's hard drive.",
+  "date": "2025-02-02",
+  "gold": "FAKE",
+  "url": "https://www.snopes.com/fact-check/bin-laden-avril-lavigne-hard-drive/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/01/avril_hard_drive_image.png",
+  "image": "images/snopes25-0784.jpg"
+ },
+ {
+  "id": "snopes25-0793",
+  "claim": "An image authentically showed a New York Daily Mirror newspaper clipping from the 1950s with the question, \"If a woman needs it, should she be spanked?\"",
+  "date": "2025-01-31",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/woman-newspaper-archives-spanked/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/01/if_a_woman_needs_it_should_she_be_spanked.png",
+  "image": "images/snopes25-0793.jpg"
+ },
+ {
+  "id": "snopes25-0799",
+  "claim": "A study found that cats learn to associate images with words faster than human babies do.",
+  "date": "2025-01-30",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/cats-images-words-babies/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/01/cats_learn_words_faster_than_human_babies.jpg",
+  "image": "images/snopes25-0799.jpg"
+ },
+ {
+  "id": "snopes25-0819",
+  "claim": "A photo authentically shows Elon Musk and Jeff Bezos seated together.",
+  "date": "2025-01-26",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/musk-bezos-photo/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/01/ff.png",
+  "image": "images/snopes25-0819.jpg"
+ },
+ {
+  "id": "snopes25-0840",
+  "claim": "A photograph authentically shows a man in a wetsuit kneeling beside a giant squid.",
+  "date": "2025-01-23",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/large-squid-photo/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/01/giant_squid_photo.png",
+  "image": "images/snopes25-0840.jpg"
+ },
+ {
+  "id": "snopes25-0850",
+  "claim": "An image authentically shows a vintage print advertisement for Chase & Sanborn coffee displaying a photo of a man raising his hand to spank a woman bent over in his lap.",
+  "date": "2025-01-21",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/vintage-coffee-ad/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/01/chase_sanborn_coffee_featured.jpg",
+  "image": "images/snopes25-0850.jpg"
+ },
+ {
+  "id": "snopes25-0858",
+  "claim": "A photo authentically shows \"future French President Macron with his future wife\" while he was a teen and she was his teacher.",
+  "date": "2025-01-19",
+  "gold": "FAKE",
+  "url": "https://www.snopes.com/fact-check/photo-emmanuel-brigitte-macron/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/01/macrons_manipualted_image.png",
+  "image": "images/snopes25-0858.jpg"
+ },
+ {
+  "id": "snopes25-0859",
+  "claim": "An image authentically showed a New York Daily Mirror newspaper clipping from the 1950s with the question, \"If a woman needs it, should she be spanked?\"",
+  "date": "2025-01-19",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/news/2025/01/19/women-newspaper-1950s-spanking/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/01/daily_mirror_1950s_clipping.png",
+  "image": "images/snopes25-0859.jpg"
+ },
+ {
+  "id": "snopes25-0870",
+  "claim": "A photo authentically shows a bright baby-blue, retro Volkswagen van parked on a street that survived the Pacific Palisades Wildfire unscathed in Los Angeles in early 2025.",
+  "date": "2025-01-16",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/vw-van-palisades-fire/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/01/fire-van.png",
+  "image": "images/snopes25-0870.jpg"
+ },
+ {
+  "id": "snopes25-0889",
+  "claim": "Photos prove U.S. President-elect Donald Trump failed to place his right hand over his heart during former President Jimmy Carter's state funeral.",
+  "date": "2025-01-13",
+  "gold": "FAKE",
+  "url": "https://www.snopes.com/fact-check/trump-hand-over-heart-carter-funeral/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/01/trump_hand_heart_getty.jpg",
+  "image": "images/snopes25-0889.jpg"
+ },
+ {
+  "id": "snopes25-0902",
+  "claim": "The CBS News TV show \"60 Minutes\" advised viewers to copy and paste a legal notice on Facebook that forbids Meta from using their personal data and photos.",
+  "date": "2025-01-09",
+  "gold": "FAKE",
+  "url": "https://www.snopes.com/fact-check/facebook-60-minutes-personal-data/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/01/facebook_exclamation.jpg",
+  "image": "images/snopes25-0902.jpg"
+ },
+ {
+  "id": "snopes25-0911",
+  "claim": "A photo circulating on social media for years authentically showed a 37-million-year-old fossilized whale skeleton discovered in Egypt.",
+  "date": "2025-01-07",
+  "gold": "REAL",
+  "url": "https://www.snopes.com/fact-check/photo-egypt-whale-skeleton/",
+  "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/01/whale_skeleton_repackage_featured_image.jpg",
+  "image": "images/snopes25-0911.jpg"
+ }
+]

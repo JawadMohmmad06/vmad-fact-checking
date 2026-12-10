@@ -1,0 +1,4 @@
+arm,n,accuracy,acc_REAL,acc_FAKE,coverage,acc_answered,confident_errors,tokens_per_claim
+original full run,61,80.3,39/50,10/11,57.4,91.4,3,5135
+text only,61,80.3,40/50,9/11,59.0,88.9,4,4925
+with image,61,78.7,38/50,10/11,60.7,75.7,9,5725

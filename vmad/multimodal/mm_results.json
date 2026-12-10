@@ -1,0 +1,38 @@
+{
+ "original_full_run": {
+  "n": 61,
+  "accuracy": 80.3,
+  "acc_REAL": "39/50",
+  "acc_FAKE": "10/11",
+  "coverage": 57.4,
+  "acc_answered": 91.4,
+  "confident_errors": 3,
+  "tokens_per_claim": 5135
+ },
+ "text_only": {
+  "n": 61,
+  "accuracy": 80.3,
+  "acc_REAL": "40/50",
+  "acc_FAKE": "9/11",
+  "coverage": 59.0,
+  "acc_answered": 88.9,
+  "confident_errors": 4,
+  "tokens_per_claim": 4925
+ },
+ "with_image": {
+  "n": 61,
+  "accuracy": 78.7,
+  "acc_REAL": "38/50",
+  "acc_FAKE": "10/11",
+  "coverage": 60.7,
+  "acc_answered": 75.7,
+  "confident_errors": 9,
+  "tokens_per_claim": 5725
+ },
+ "paired": {
+  "text_only_right": 7,
+  "image_only_right": 6,
+  "exact_p": 1.0
+ },
+ "img_cited_share": 23.0
+}
