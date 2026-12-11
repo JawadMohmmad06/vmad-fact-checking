@@ -6,6 +6,7 @@ It is compared with the public D2D/ED2D (Debate-to-Detect) implementation on all
 
 - **Paper:** IEEE Access format, LaTeX in [`paper/`](paper/).
 - **Results notebook, with saved outputs:** [`vmad_results.ipynb`](vmad_results.ipynb), also [open in Colab](https://colab.research.google.com/github/JawadMohmmad06/vmad-fact-checking/blob/main/vmad_results.ipynb).
+- **Live-run notebook (GPU, RunPod), with saved outputs:** [`vmad_runpod_run.ipynb`](vmad_runpod_run.ipynb). It starts the LLM servers and runs V-MAD on all 448 claims, then the multimodal image pilot, step by step. Re-run on 11 Dec 2026 with fresh web search: V-MAD 82.8% accuracy (paper run 83.0%), 22 confident errors, 0 fact-check snippets leaked; image pilot 78.7% text-only vs 82.0% with image (McNemar p = 0.77, not significant).
 - **Summary:** [`V-MAD_Project_Summary.pdf`](V-MAD_Project_Summary.pdf).
 - **Slides:** [`V-MAD_Full_Results.pptx`](V-MAD_Full_Results.pptx).
 
@@ -107,6 +108,7 @@ Live web search changes over time. Every snippet retrieved on 3 December 2026 is
 
 ```
 vmad_results.ipynb        analysis notebook with saved outputs (every paper number and figure)
+vmad_runpod_run.ipynb     live GPU run of V-MAD (448 claims) and multimodal V-MAD, with saved outputs
 requirements.txt          Python packages
 configs/full_run.yaml     all settings of the full run
 paper/                    IEEE Access LaTeX source (main.tex, refs.bib, ieeeaccess.cls + fonts)
@@ -123,6 +125,8 @@ vmad/
   full_extras.py          extra numbers for the paper
   aurc_ci.py              bootstrap CIs for AURC and ROC-AUC
   build_notebook.py       builds and executes vmad_results.ipynb
+  build_runpod_notebook.py  writes vmad_runpod_run.ipynb (run it on a GPU with papermill)
+  notebook_run/           outputs of the live notebook run (V-MAD JSONL, image descriptions, both image arms)
   dashboard.py, sync_full.sh   progress dashboard used during the run
   full_run/               raw outputs of the full run and run logs
   report_full/            stats.json, extras.json, aurc_ci.json, risk–coverage figure

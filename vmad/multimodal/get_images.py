@@ -15,6 +15,7 @@ def get(url):
     return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30).read()
 
 rows = [r for r in csv.DictReader(open(HERE.parent / "snopes25_448.csv")) if IMG_WORDS.search(r["claim"])]
+(HERE / "images").mkdir(exist_ok=True)
 out = []
 for r in rows:
     dst = HERE / "images" / f"{r['id']}.jpg"

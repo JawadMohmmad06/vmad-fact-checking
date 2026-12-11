@@ -1,0 +1,42 @@
+{
+ "partA": {
+  "accuracy %": 82.8125,
+  "macro-F1": 0.8265268663096227,
+  "REAL right": "164/196",
+  "FAKE right": "207/252",
+  "coverage %": 66.07142857142857,
+  "acc. answered %": 92.56756756756756,
+  "confident errors": 22.0,
+  "LLM calls/claim": 5.0,
+  "tokens/claim": 5061.600446428572
+ },
+ "partB": {
+  "V-MAD run (Part A)": {
+   "accuracy %": 81.9672131147541,
+   "REAL right": "42/50",
+   "FAKE right": "8/11",
+   "coverage %": 50.81967213114754,
+   "acc. answered %": 87.09677419354838,
+   "confident errors": 4.0,
+   "tokens/claim": 5206.360655737705
+  },
+  "text only": {
+   "accuracy %": 78.68852459016394,
+   "REAL right": "40/50",
+   "FAKE right": "8/11",
+   "coverage %": 52.459016393442624,
+   "acc. answered %": 84.375,
+   "confident errors": 5.0,
+   "tokens/claim": 5006.016393442623
+  },
+  "with image": {
+   "accuracy %": 81.9672131147541,
+   "REAL right": "41/50",
+   "FAKE right": "9/11",
+   "coverage %": 55.73770491803278,
+   "acc. answered %": 73.52941176470588,
+   "confident errors": 9.0,
+   "tokens/claim": 5839.393442622951
+  }
+ }
+}

@@ -94,8 +94,12 @@ def web_search(query, n=6, tries=3):
             with _search_lock:
                 res = list(DDGS().text(query, max_results=n))
                 time.sleep(1.0)
+            # Some ddgs backends return relative redirect links (e.g. /go/v1/...) whose real
+            # host is unknown; the leakage guard cannot check them, so they are dropped.
             return [{"url": r.get("href", ""), "title": r.get("title", ""),
-                     "text": r.get("body", ""), "source": "web"} for r in res]
+                     "text": r.get("body", ""), "source": "web"} for r in res
+                    if urlparse(r.get("href", "")).scheme in ("http", "https")
+                    and urlparse(r.get("href", "")).hostname]
         except Exception:
             time.sleep(2 * (attempt + 1))
     _usage.search_errors += 1
