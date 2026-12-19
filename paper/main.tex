@@ -179,6 +179,36 @@ V-MAD, evidence cov. & \rev{0.119 [0.081, 0.154]} & \rev{15.6\%} & \rev{12.9\%} 
 
 As an illustration of the benefit of retrieval, consider the claim that an image authentically showed a 1950s \emph{New York Daily Mirror} clipping (gold \textsc{Real}). The baseline returned \textsc{Fake} (judge totals \rev{17 vs.\ 18}). For V-MAD, the verifier marked every atomic fact as settled by the retrieved evidence, and the judge returned \textsc{Real} with $p_{\text{true}}=95$.
 
+\subsection{Reproducibility}
+\label{sec:repro}
+
+To check that the result does not depend on one run, we repeated the whole V-MAD evaluation on 11 December 2026 in a Jupyter notebook whose outputs are saved in the repository. Evidence was retrieved again from scratch, with the same model, prompts and 448 claims. The re-run classified 82.8\% of claims correctly (95\% CI [79.2, 86.2]), against 83.0\% in the main run. Both runs gave the same forced verdict on 85.5\% of claims, and their paired correctness did not differ (33 claims right only in the main run, 32 only in the re-run; exact McNemar $p=1.0$). Against the baseline the re-run was again far better (160 vs.\ 38 discordant claims, $p=5.2\times10^{-19}$). With abstention it answered 66.1\% of claims with 92.6\% accuracy and 22 confident errors, and its plain-confidence AURC was 0.074 (0.078 in the main run). The leakage guard removed 1{,}012 fact-checking results on 372 claims, and no retained snippet came from a fact-checking domain.
+
+\subsection{Pilot: adding the claim image}
+\label{sec:mm}
+
+Many Snopes claims are about a picture. As a small extension we selected the 61 claims whose text refers to a still image (photo, screenshot, meme; 50 \textsc{Real}, 11 \textsc{Fake}) and downloaded only the image shown on each fact-check page, never its text. A new \emph{Look} step uses Qwen2.5-VL-7B-Instruct~\cite{bai2025qwen25vl} to describe the image (content, people, visible text, image type, era clues and signs of editing) without judging the claim; mentions of fact-checking sites are removed. The description is added to the evidence list as one extra item, \texttt{[IMG]}, and debate, verification and judgment then run as before. A text-only arm on the same evidence serves as the control, so the image is the only difference.
+
+Table~\ref{tab:mm} shows two runs: one on the archived evidence of the main run, and one inside the notebook re-run with fresh evidence. Neither showed a reliable effect ($p=1.0$ and $p=0.77$), and the direction of the difference changed between runs. In both runs the image arm made more confident errors (9 vs.\ 4 and 9 vs.\ 5), and the verifier cited \texttt{[IMG]} on 21--23\% of claims. The image fixed some verdicts: for a photograph of an Assyrian deity statue, the description of an excavation scene turned an incorrect \textsc{Fake} into \textsc{Real}. It also introduced errors: for a satellite photograph of New York after 11 September 2001, the vision model reported no smoke although the plume is clearly visible, and the judge changed a correct \textsc{Real} into \textsc{Fake}. A small model's description is noisy evidence, and most of these claims ask whether a picture is authentic, which a description alone cannot settle.
+
+\begin{table}[t]
+\caption{Image pilot on 61 image claims (50 Real, 11 Fake). Ans.\ is coverage; Acc.\ ans.\ is accuracy on answered claims. $p$ is the exact McNemar test between the two arms.}
+\label{tab:mm}
+\centering
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llcccc}
+\toprule
+Evidence & Arm & Acc. & Ans. & Acc.\ ans. & Conf.\ err. \\
+\midrule
+Archived & Text only & 80.3 & 59.0 & 88.9 & 4 \\
+($p=1.0$) & With image & 78.7 & 60.7 & 75.7 & 9 \\
+\midrule
+Fresh & Text only & 78.7 & 52.5 & 84.4 & 5 \\
+($p=0.77$) & With image & 82.0 & 55.7 & 73.5 & 9 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
 \section{Discussion}
 
 \rev{The full evaluation supports two parts of the V-MAD design. Grounding a short debate in multi-source evidence with explicit verification gave higher accuracy than the much longer Wikipedia-grounded debate, at a small fraction of the tokens. A judge that can abstain also cut confidently wrong verdicts by two thirds (76 to 26).} \rev{Because V-MAD changes the evidence source, the debate length and adds verification at once, these results do not yet show which component is responsible for the gain.}
@@ -198,16 +228,18 @@ The results do not support the specific abstention signal we proposed. ``No evid
 
 \rev{\textbf{Unvalidated verifier.} The verifier is the same model as the debaters it checks, and its labels, which drive the decisive fraction and the unsupported-assertion rate, have not been compared with human annotation.}
 
-\textbf{Single model and single run.} All agents share one model, and each system was run once. Stochastic decoding (temperature 1 in the baseline, 0.3 for V-MAD's debaters) adds run-to-run variance that we did not measure.
+\textbf{Single model and few runs.} All agents share one model. The baseline was run once and V-MAD twice (Section~\ref{sec:repro}). Stochastic decoding (temperature 1 in the baseline, 0.3 for V-MAD's debaters) adds run-to-run variance; the two V-MAD runs gave the same forced verdict on 85.5\% of claims, but we did not measure the baseline's variance.
+
+\textbf{Image pilot.} The image pilot is small (61 claims, only 11 \textsc{Fake}), uses a 7B vision model and a single image per claim, and its results are exploratory (Section~\ref{sec:mm}).
 
 \textbf{Ethics.} Debate transcripts can be persuasive even when wrong. A system that abstains when evidence is insufficient is intended to reduce that risk, but automated verdicts should support, not replace, human fact-checkers. We used only publicly available claims and web content.
 
 \section{Conclusion}
 
-\rev{We introduced V-MAD, an evidence-grounded multi-agent debate pipeline with claim-level verification and abstention. On all 448 binary Snopes25 claims with a shared open model, it was more accurate than the public D2D/ED2D implementation (83.0\% vs.\ 55.6\%, $p=1.5\times10^{-20}$) while using about 19$\times$ fewer tokens. Its abstention option cut confident errors from 76 to 26 at 69.6\% coverage. An abstention signal based on evidence coverage underperformed plain confidence, because missing evidence tended to indicate false claims. Next steps are date-restricted retrieval, component ablations, human validation of the verifier, calibrated abstention and evaluation on further benchmarks.}
+\rev{We introduced V-MAD, an evidence-grounded multi-agent debate pipeline with claim-level verification and abstention. On all 448 binary Snopes25 claims with a shared open model, it was more accurate than the public D2D/ED2D implementation (83.0\% vs.\ 55.6\%, $p=1.5\times10^{-20}$) while using about 19$\times$ fewer tokens. Its abstention option cut confident errors from 76 to 26 at 69.6\% coverage. An abstention signal based on evidence coverage underperformed plain confidence, because missing evidence tended to indicate false claims. A full re-run with freshly retrieved evidence reproduced the accuracy (82.8\%, $p=1.0$ against the main run). A pilot that added a vision model's description of the claim image gave no reliable gain on 61 image claims. Next steps are date-restricted retrieval, component ablations, human validation of the verifier, calibrated abstention, evaluation on further benchmarks and a stronger vision model for image claims.}
 
 \section*{Data and Code Availability}
-\rev{Code, prompts, the 448-claim test set, all per-claim outputs (including every retrieved evidence snippet, verifier label and judge rationale), run logs and an analysis notebook that reproduces every number and figure are available at \url{https://github.com/JawadMohmmad06/vmad-fact-checking}. Snopes25 is available from the D2D/ED2D authors' repository.}
+\rev{Code, prompts, the 448-claim test set, all per-claim outputs (including every retrieved evidence snippet, verifier label and judge rationale), run logs, an analysis notebook that reproduces every number and figure, and a notebook with the saved outputs of the live re-run and the image pilot are available at \url{https://github.com/JawadMohmmad06/vmad-fact-checking}. Snopes25 is available from the D2D/ED2D authors' repository.}
 
 \section*{Acknowledgment}
 \rev{The author used Claude Opus 5.5 (Anthropic, model ID claude-opus-5-5) through Claude Code to help write the experiment code, run the experiments, generate the draw.io figure sources and draft and edit all sections of this paper. The same model produced the AI referee report that guided this revision. All numbers were recomputed from the released raw outputs, and the author takes full responsibility for the content. \textbf{Funding:} none. \textbf{Conflict of interest:} none declared.}
